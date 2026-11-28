@@ -173,7 +173,7 @@ python scripts/build_presentation_pptx.py
 
 ## Project Owner & Academic Evaluation
 - **Author:** Paras Sihag  
-- **University Roll Number:** 2300321530124  
+- **University Roll Number:** 2500320100798
 - **Degree:** Bachelor of Technology in Computer Science & Engineering (Data Analytics)  
-- **College:** ABES Engineering College, Ghaziabad (Affiliated to AKTU, Lucknow)  
-- **Academic Session:** 2025–2026 (Semester IV)  
+- **College:** ABES Engineering College, Ghaziabad 
+- **Academic Session:** 2026–2027 (Semester III)  
