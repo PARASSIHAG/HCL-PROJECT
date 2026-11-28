@@ -1,0 +1,48 @@
+JOB_TITLE,DEPARTMENT_NAME,EMPLOYEE_COUNT,AVERAGE_SALARY,MIN_SALARY,MAX_SALARY
+VP of Global Sales,Finance,1,240000.0,240000.0,240000.0
+Chief Financial Officer,Finance,22,232204.1,176421.16,240000.0
+VP of Engineering,Engineering,50,227950.74,178089.65,240000.0
+General Counsel,Legal,8,224353.41,185793.39,240000.0
+VP of Global Sales,Sales,44,219828.67,164985.81,240000.0
+Chief People Officer,Human Resources,15,211086.54,183832.68,240000.0
+Head of Analytics,Data Analytics,25,198746.16,105000.0,240000.0
+Controller,Finance,14,187509.54,166385.78,218400.85
+Controller,Sales,1,187232.2,187232.2,187232.2
+Engineering Manager,Engineering,41,186758.67,128500.0,240000.0
+Senior Legal Counsel,Legal,7,174145.09,135346.62,224586.09
+Director of Marketing,Marketing,30,160692.99,85400.59,223931.35
+Director of Operations,Operations,13,159358.9,130516.31,200815.49
+Lead Data Engineer,Data Analytics,25,158458.3,122093.85,210058.42
+Sales Manager,Sales,27,146082.29,92718.65,191895.67
+Senior Software Engineer,Engineering,51,144060.14,106028.08,181445.43
+Corporate Counsel,Legal,10,143338.62,100469.48,181025.16
+Finance Manager,Finance,12,142361.43,96002.45,172402.57
+Senior Account Executive,Engineering,1,137178.1,137178.1,137178.1
+Data Scientist,Data Analytics,32,134231.84,100792.46,171381.86
+Talent Acquisition Manager,Human Resources,13,132476.88,106217.15,159637.29
+Senior Data Analyst,Data Analytics,28,122875.35,87916.16,170371.15
+DevOps Engineer,Engineering,50,116996.8,85771.28,161459.06
+Operations Manager,Operations,19,113488.2,84371.07,136409.42
+Senior Account Executive,Sales,29,111303.79,79233.55,154562.44
+Wellness Program Manager,Healthcare Support,14,107566.61,78559.9,143976.12
+HR Business Partner,Human Resources,16,105242.85,92754.19,131227.1
+Software Engineer II,Engineering,32,103605.83,59748.5,138230.45
+Brand Manager,Marketing,25,102406.66,77373.66,124790.66
+HR Business Partner,Data Analytics,1,102193.94,102193.94,102193.94
+Senior Financial Analyst,Finance,20,97237.25,64970.76,110627.14
+Data Analyst,Data Analytics,22,83945.02,55412.67,104942.18
+Account Executive,Sales,32,83873.62,57179.71,114999.52
+Digital Marketing Specialist,Marketing,27,77735.99,60102.01,94311.16
+Ergonomic Specialist,Healthcare Support,8,76412.18,57011.23,97870.48
+Software Engineer I,Engineering,48,75446.03,36418.61,110181.53
+Occupational Health Nurse,Healthcare Support,12,75142.14,57695.35,95403.18
+Operations Specialist,Operations,16,73798.77,58025.35,100242.22
+Financial Analyst,Finance,22,66103.32,46372.46,91770.27
+HR Specialist,Human Resources,15,65345.48,55571.31,82081.91
+Junior Data Analyst,Data Analytics,32,63140.25,34548.56,80181.56
+Paralegal,Legal,8,56838.98,41260.34,72809.01
+Sales Representative,Sales,45,53047.12,33123.79,73208.28
+Marketing Coordinator,Marketing,24,50366.57,34975.25,59446.2
+HR Assistant,Human Resources,14,48536.29,38998.65,57895.23
+Operations Associate,Operations,18,48323.3,34288.06,59912.87
+Software Engineer I,Sales,1,47276.9,47276.9,47276.9

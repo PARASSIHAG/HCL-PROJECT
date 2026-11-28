@@ -1,0 +1,8 @@
+timestamp,issue,rule_applied,rows_affected
+2026-11-27 23:25:45,Duplicate Employee ID,Keep first occurrence; quarantine subsequent duplicates,5
+2026-11-27 23:25:45,Missing Department,Quarantine records with null or blank department,1
+2026-11-27 23:25:45,Inconsistent Department Casing/Whitespace,Trim whitespace and normalize to canonical title casing,5
+2026-11-27 23:25:45,Invalid Salary,Quarantine non-positive or null salary records,4
+2026-11-27 23:25:45,Negative Experience Years,Quarantine records with negative experience values,1
+2026-11-27 23:25:45,Future Hire Date,Quarantine prospective hire dates exceeding audit date 2025-12-31,3
+2026-11-27 23:25:45,Salary Ties Verification,Preserved 70 records with salary ties for RANK() and DENSE_RANK() evaluation,70

@@ -1,0 +1,7 @@
+platform,headcount,total_payroll,status
+Raw CSV Ingestion,1034,130471654.01,Contains Injected Test Anomaly Rows
+Cleaned CSV,1020,128312210.32,Sanitized & Verified Baseline
+Python (Pandas),1020,128312210.32,Exact Match with Clean Baseline
+Oracle / SQLite SQL,1020,128312210.32,Exact Match with Python (0.00 discrepancy)
+Excel Workbook (Clean Data),1020,128312210.32,Reconciled via SUM() and SUMIFS()
+Power BI Data Model,1020,128312210.32,Reconciled via DAX [Total Salary Expenditure]

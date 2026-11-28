@@ -1,0 +1,11 @@
+EMPLOYEE_ID,FULL_NAME,DEPARTMENT_NAME,JOB_TITLE,BASE_SALARY,GLOBAL_SALARY_RANK
+EMP-01951,Sophia Taylor,Data Analytics,Head of Analytics,240000.0,1
+EMP-01020,Aarav Mehta,Engineering,VP of Engineering,240000.0,1
+EMP-01103,Daniel Moore,Engineering,VP of Engineering,240000.0,1
+EMP-01123,Rohan Thomas,Engineering,Engineering Manager,240000.0,1
+EMP-01161,Siddharth Thomas,Engineering,Engineering Manager,240000.0,1
+EMP-01170,Rhea Smith,Engineering,VP of Engineering,240000.0,1
+EMP-01179,Kavita Gupta,Engineering,VP of Engineering,240000.0,1
+EMP-01196,Ananya Clark,Engineering,VP of Engineering,240000.0,1
+EMP-01235,Rahul Mishra,Engineering,VP of Engineering,240000.0,1
+EMP-01246,Alexander Williams,Engineering,VP of Engineering,240000.0,1

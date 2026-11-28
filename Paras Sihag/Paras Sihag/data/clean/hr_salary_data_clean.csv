@@ -1,0 +1,1021 @@
+EmployeeID,FirstName,LastName,Department,JobTitle,HireDate,Salary,ExperienceYears,EducationLevel,Location,PerformanceScore,EmploymentStatus
+EMP-01951,Sophia,Taylor,Data Analytics,Head of Analytics,2022-04-17,240000.0,12.5,Bachelor's,Atlanta,2,Active
+EMP-01812,Isabella,Sharma,Data Analytics,Head of Analytics,2020-01-30,239140.51,14.0,Bachelor's,New York,2,Active
+EMP-01282,James,Smith,Data Analytics,Head of Analytics,2024-11-11,231011.28,13.6,Bachelor's,Boston,3,Active
+EMP-01974,Sarah,Lee,Data Analytics,Head of Analytics,2023-12-22,230208.94,17.6,Bachelor's,Austin,4,Active
+EMP-01765,Olivia,Reddy,Data Analytics,Head of Analytics,2020-06-01,227388.98,11.3,Bachelor's,Boston,5,Active
+EMP-01595,Ethan,Patel,Data Analytics,Head of Analytics,2024-12-17,224149.66,14.7,Master's,San Francisco,4,Active
+EMP-01604,Aditi,Sharma,Data Analytics,Head of Analytics,2020-07-15,218539.33,15.9,Master's,Seattle,5,Active
+EMP-01713,Arjun,Joshi,Data Analytics,Head of Analytics,2018-04-02,218128.05,16.7,Bachelor's,Austin,3,Active
+EMP-01590,Jessica,Rao,Data Analytics,Head of Analytics,2023-05-03,216642.37,14.3,Bachelor's,Seattle,2,Active
+EMP-01874,William,Rao,Data Analytics,Head of Analytics,2020-04-10,214569.95,15.4,Bachelor's,Austin,3,Active
+EMP-01581,William,Verma,Data Analytics,Head of Analytics,2019-06-26,211536.84,10.1,Master's,Chicago,5,Active
+EMP-01761,Kavita,Reddy,Data Analytics,Head of Analytics,2020-08-23,210449.94,12.2,Bachelor's,Atlanta,3,Active
+EMP-01447,Rahul,Jackson,Data Analytics,Lead Data Engineer,2022-10-08,210058.42,7.3,High School,San Francisco,2,Active
+EMP-01968,Aarav,Mehta,Data Analytics,Lead Data Engineer,2024-08-20,197866.62,7.0,Master's,Chicago,2,Active
+EMP-01995,Sophia,Taylor,Data Analytics,Head of Analytics,2018-10-15,197165.32,16.2,Master's,Austin,3,Active
+EMP-01265,Isabella,Lee,Data Analytics,Head of Analytics,2019-07-07,197054.78,11.5,Master's,San Francisco,1,Active
+EMP-01799,Ethan,Anderson,Data Analytics,Head of Analytics,2021-08-16,192323.59,17.7,Bachelor's,Chicago,4,Active
+EMP-01965,James,Patel,Data Analytics,Head of Analytics,2019-11-24,192103.05,13.8,Bachelor's,New York,4,Terminated
+EMP-01677,Arjun,Moore,Data Analytics,Head of Analytics,2018-10-23,189967.45,16.5,Master's,Chicago,2,Active
+EMP-01485,Rohan,Sharma,Data Analytics,Head of Analytics,2018-02-16,187185.05,11.1,Bachelor's,Chicago,3,Active
+EMP-01328,Rahul,Williams,Data Analytics,Head of Analytics,2022-12-17,185213.8,10.6,Bachelor's,Boston,1,Active
+EMP-01945,Arjun,Nair,Data Analytics,Lead Data Engineer,2025-02-18,184140.84,11.4,Bachelor's,New York,4,Active
+EMP-01585,Michael,Brown,Data Analytics,Head of Analytics,2018-09-19,183829.27,10.9,Master's,Seattle,5,Active
+EMP-01820,Priya,Wilson,Data Analytics,Lead Data Engineer,2022-08-31,175474.23,10.5,High School,Seattle,3,Active
+EMP-01640,Isabella,Miller,Data Analytics,Lead Data Engineer,2024-09-23,173790.02,10.6,Bachelor's,Dallas,1,Active
+EMP-01412,Siddharth,Clark,Data Analytics,Lead Data Engineer,2023-02-19,172565.69,9.7,Bachelor's,San Francisco,1,Active
+EMP-01333,Ethan,Lee,Data Analytics,Head of Analytics,2021-03-22,171385.03,11.6,Master's,Seattle,4,On Leave
+EMP-01757,Aarav,Iyer,Data Analytics,Data Scientist,2021-08-25,171381.86,6.9,High School,Seattle,1,Active
+EMP-01658,Arjun,Sihag,Data Analytics,Senior Data Analyst,2019-02-24,170371.15,9.1,Master's,Austin,3,Active
+EMP-01781,Isabella,Moore,Data Analytics,Lead Data Engineer,2023-12-27,169998.22,9.8,Bachelor's,Boston,3,Active
+EMP-01755,Ethan,Sihag,Data Analytics,Lead Data Engineer,2025-09-12,167388.9,8.1,Bachelor's,Chicago,3,Active
+EMP-01145,Kavita,Mehta,Data Analytics,Data Scientist,2025-04-07,166399.5,8.7,Bachelor's,Chicago,3,Active
+EMP-01187,Vikram,Iyer,Data Analytics,Head of Analytics,2018-03-29,165238.26,15.1,Bachelor's,New York,4,Active
+EMP-01938,Sneha,Brown,Data Analytics,Lead Data Engineer,2024-08-15,164573.92,8.8,Master's,Atlanta,3,Active
+EMP-01519,Rahul,Mishra,Data Analytics,Head of Analytics,2022-08-15,164559.51,12.4,Bachelor's,Dallas,4,Active
+EMP-01327,Rohan,Anderson,Data Analytics,Data Scientist,2019-08-23,163736.19,8.1,Master's,Boston,4,Active
+EMP-01349,Vikram,Jackson,Data Analytics,Lead Data Engineer,2018-11-16,163050.78,10.2,Master's,San Francisco,4,Active
+EMP-01194,Alexander,Rao,Data Analytics,Lead Data Engineer,2025-05-22,160362.73,6.3,Master's,Boston,2,Active
+EMP-01125,Sarah,Patel,Data Analytics,Lead Data Engineer,2019-02-11,159849.2,11.8,Bachelor's,Austin,2,Active
+EMP-01828,Arjun,Anderson,Data Analytics,Lead Data Engineer,2020-11-06,155891.2,11.6,Master's,Seattle,2,Active
+EMP-01184,Emily,Sihag,Data Analytics,Head of Analytics,2022-12-22,155862.96,13.0,Master's,Dallas,2,Active
+EMP-01769,Alexander,Singh,Data Analytics,Data Scientist,2023-03-15,155812.47,7.1,Bachelor's,Chicago,3,Active
+EMP-01616,James,Kumar,Data Analytics,Senior Data Analyst,2021-04-24,155807.22,8.5,Bachelor's,Chicago,3,Active
+EMP-01019,Sneha,Anderson,Data Analytics,Data Scientist,2023-04-02,155670.65,7.0,Bachelor's,Boston,3,Active
+EMP-01124,Robert,Jackson,Data Analytics,Data Scientist,2024-08-07,155190.65,5.5,Bachelor's,Atlanta,3,Active
+EMP-01924,Emily,Jones,Data Analytics,Data Scientist,2021-01-21,154341.62,7.4,High School,Chicago,3,Active
+EMP-01082,Alexander,Moore,Data Analytics,Lead Data Engineer,2019-10-14,153466.02,8.7,Bachelor's,Dallas,2,Active
+EMP-01026,Mia,Gupta,Data Analytics,Lead Data Engineer,2019-06-10,153426.66,10.6,PhD,Dallas,5,Active
+EMP-01800,Rahul,Mehta,Data Analytics,Senior Data Analyst,2021-05-08,152944.12,7.4,Master's,Austin,1,Active
+EMP-01683,Michael,Brown,Data Analytics,Lead Data Engineer,2022-11-28,152255.81,6.5,Master's,Atlanta,4,Active
+EMP-01936,Daniel,Lee,Data Analytics,Data Scientist,2021-03-02,152190.44,8.2,Master's,Seattle,3,Active
+EMP-01832,Ananya,Sihag,Data Analytics,Data Scientist,2019-07-21,147367.94,5.8,High School,Boston,2,Active
+EMP-02018,Kunal,Clark,Data Analytics,Lead Data Engineer,2025-01-12,147030.22,11.7,High School,Boston,3,Active
+EMP-01493,Emily,Gupta,Data Analytics,Lead Data Engineer,2023-08-19,146754.54,8.2,Bachelor's,New York,4,Active
+EMP-01571,Sarah,Jackson,Data Analytics,Senior Data Analyst,2022-09-04,145353.5,6.3,Bachelor's,San Francisco,2,Active
+EMP-01913,Sneha,Chopra,Data Analytics,Senior Data Analyst,2021-10-21,144693.83,9.2,Master's,Atlanta,3,Active
+EMP-01278,Emma,Anderson,Data Analytics,Lead Data Engineer,2019-09-21,143409.2,6.2,Bachelor's,Dallas,3,Active
+EMP-01287,Mia,Verma,Data Analytics,Senior Data Analyst,2022-02-20,143272.28,7.8,Bachelor's,Dallas,3,Active
+EMP-01821,Priya,Johnson,Data Analytics,Lead Data Engineer,2018-10-16,142705.08,6.2,High School,Boston,4,Active
+EMP-01883,Pooja,Taylor,Data Analytics,Data Scientist,2018-04-13,142308.31,5.6,Bachelor's,Chicago,3,Active
+EMP-02006,Aditi,Lee,Data Analytics,Lead Data Engineer,2025-11-12,141171.96,6.3,Bachelor's,Chicago,3,Terminated
+EMP-01749,Kunal,Kumar,Data Analytics,Data Scientist,2020-08-19,140796.56,7.7,Bachelor's,Austin,5,Active
+EMP-01659,Robert,Mishra,Data Analytics,Lead Data Engineer,2025-10-22,139496.42,10.7,Bachelor's,Boston,4,Active
+EMP-01726,Rohan,Sharma,Data Analytics,Data Scientist,2025-09-18,139206.15,7.3,Bachelor's,Seattle,3,On Leave
+EMP-01378,James,Wilson,Data Analytics,Lead Data Engineer,2023-03-24,138705.97,11.3,Master's,San Francisco,3,Active
+EMP-01811,Sneha,Chopra,Data Analytics,Data Scientist,2020-12-14,138597.36,5.5,High School,Seattle,3,Active
+EMP-01281,Aditi,Bhatia,Data Analytics,Data Scientist,2024-04-19,138062.84,6.6,Bachelor's,San Francisco,1,Active
+EMP-01015,Arjun,Clark,Data Analytics,Data Scientist,2025-03-18,136565.36,8.4,Bachelor's,Dallas,4,Active
+EMP-01342,Pooja,Lee,Data Analytics,Senior Data Analyst,2018-01-28,136533.48,9.7,Master's,Boston,3,Active
+EMP-01098,Siddharth,Nair,Data Analytics,Data Scientist,2024-04-29,135494.01,7.3,Master's,Austin,5,Active
+EMP-01986,Isabella,Johnson,Data Analytics,Data Scientist,2025-06-27,134762.28,7.5,Master's,Seattle,3,Active
+EMP-01850,Michael,Sharma,Data Analytics,Senior Data Analyst,2019-04-01,133549.06,8.5,Bachelor's,Boston,3,Active
+EMP-01707,James,Bhatia,Data Analytics,Data Scientist,2022-02-05,132736.8,7.3,Master's,San Francisco,3,Active
+EMP-01316,Jessica,Mehta,Data Analytics,Data Scientist,2025-09-19,132692.91,6.9,PhD,New York,3,Active
+EMP-01438,Vikram,Nair,Data Analytics,Senior Data Analyst,2021-06-04,132298.34,5.6,Bachelor's,San Francisco,3,Active
+EMP-01138,Neha,Miller,Data Analytics,Data Scientist,2021-03-26,132118.86,7.5,Master's,Atlanta,3,Active
+EMP-01594,Jessica,Wilson,Data Analytics,Senior Data Analyst,2023-03-15,130121.43,7.9,Master's,San Francisco,3,Active
+EMP-01642,Aarav,Miller,Data Analytics,Senior Data Analyst,2021-04-10,129244.67,9.1,Master's,Seattle,4,Active
+EMP-01873,Kavita,Sihag,Data Analytics,Data Scientist,2018-03-03,127740.36,7.8,Master's,Boston,5,Active
+EMP-01417,Siddharth,Jones,Data Analytics,Data Scientist,2022-05-29,126015.56,5.4,Master's,Seattle,4,Active
+EMP-01398,Olivia,Gupta,Data Analytics,Senior Data Analyst,2020-09-11,125941.77,5.8,PhD,Atlanta,2,Active
+EMP-01654,Rohan,Davis,Data Analytics,Lead Data Engineer,2024-05-26,125931.0,8.9,Bachelor's,Atlanta,3,Active
+EMP-01876,Isabella,Mishra,Data Analytics,Data Scientist,2018-06-21,123496.25,6.0,Master's,Atlanta,4,Active
+EMP-01382,Mia,Miller,Data Analytics,Senior Data Analyst,2023-06-25,122237.3,8.8,Bachelor's,Dallas,4,Terminated
+EMP-01702,Siddharth,Joshi,Data Analytics,Lead Data Engineer,2019-10-15,122093.85,6.8,Master's,Chicago,5,Active
+EMP-01133,Emily,Clark,Data Analytics,Data Scientist,2018-06-13,120880.63,4.4,Master's,Atlanta,4,Active
+EMP-01459,Mia,Johnson,Data Analytics,Senior Data Analyst,2021-10-15,119885.05,9.1,Master's,Chicago,3,Active
+EMP-01783,Sarah,Wilson,Data Analytics,Data Scientist,2021-05-28,119336.21,5.3,Bachelor's,New York,4,Active
+EMP-01672,Rahul,Jones,Data Analytics,Data Scientist,2019-04-10,119219.64,8.6,Bachelor's,Atlanta,2,Active
+EMP-01743,Sneha,Williams,Data Analytics,Senior Data Analyst,2023-10-04,117214.82,9.7,Bachelor's,Boston,4,Active
+EMP-01937,Pooja,Reddy,Data Analytics,Data Scientist,2019-03-15,116870.67,8.1,Master's,Seattle,3,Active
+EMP-01481,Emily,Singh,Data Analytics,Senior Data Analyst,2020-04-12,116428.6,5.4,PhD,Chicago,2,On Leave
+EMP-01495,Isabella,Williams,Data Analytics,Senior Data Analyst,2024-03-15,115831.24,6.6,Bachelor's,Dallas,3,Active
+EMP-01690,Isabella,Gupta,Data Analytics,Senior Data Analyst,2020-10-23,114274.62,8.4,Bachelor's,San Francisco,3,Active
+EMP-01621,Kunal,Sihag,Data Analytics,Senior Data Analyst,2025-08-04,113417.39,6.8,Bachelor's,Seattle,4,Active
+EMP-01237,Jessica,Gupta,Data Analytics,Senior Data Analyst,2025-08-10,110469.62,5.5,High School,Atlanta,3,Active
+EMP-01722,Sophia,Thomas,Data Analytics,Senior Data Analyst,2025-10-28,108298.07,9.4,Master's,Atlanta,4,Active
+EMP-01279,Emma,Wilson,Data Analytics,Data Scientist,2024-06-08,107985.46,7.8,Bachelor's,Chicago,3,Active
+EMP-01075,Neha,Singh,Data Analytics,Senior Data Analyst,2025-02-05,107972.76,7.6,Master's,Seattle,4,Active
+EMP-01576,Emma,Kumar,Data Analytics,Senior Data Analyst,2023-03-17,107426.23,6.8,Bachelor's,Atlanta,3,Active
+EMP-01001,Rohan,Verma,Data Analytics,Head of Analytics,2020-07-03,105000.0,12.2,Bachelor's,Chicago,2,Active
+EMP-01005,Sophia,Miller,Data Analytics,Senior Data Analyst,2021-10-10,105000.0,5.8,Master's,San Francisco,2,Active
+EMP-01276,Neha,Verma,Data Analytics,Data Analyst,2025-08-09,104942.18,5.4,Master's,Dallas,4,Active
+EMP-01347,Ethan,Chopra,Data Analytics,Data Scientist,2024-10-17,104105.4,7.7,Bachelor's,Seattle,5,Active
+EMP-01269,Emily,Mehta,Data Analytics,Senior Data Analyst,2022-06-27,102944.51,7.2,Master's,Dallas,5,Active
+EMP-01612,William,Jackson,Data Analytics,Data Scientist,2020-11-01,102735.6,4.6,Bachelor's,Dallas,3,On Leave
+EMP-01109,Mia,Iyer,Data Analytics,HR Business Partner,2021-10-26,102193.94,8.0,Bachelor's,Boston,3,Terminated
+EMP-01200,Jessica,Martin,Data Analytics,Data Scientist,2019-01-25,100808.02,6.1,Bachelor's,Seattle,3,Active
+EMP-01421,Amit,Moore,Data Analytics,Data Scientist,2024-09-15,100792.46,4.4,Bachelor's,Dallas,4,Active
+EMP-01014,Emily,Gupta,Data Analytics,Data Analyst,2024-05-12,98912.98,5.7,Bachelor's,Seattle,4,Active
+EMP-01720,Rhea,Thomas,Data Analytics,Data Analyst,2019-12-28,98263.85,4.4,Bachelor's,Dallas,4,Active
+EMP-01703,Amit,Lee,Data Analytics,Senior Data Analyst,2023-06-21,96833.59,5.2,PhD,Austin,3,Active
+EMP-01577,Rohan,Verma,Data Analytics,Data Analyst,2024-08-30,95681.36,3.5,PhD,Dallas,3,Active
+EMP-01546,Neha,Anderson,Data Analytics,Data Analyst,2024-02-19,95335.7,4.9,Master's,San Francisco,4,Active
+EMP-01730,Emma,Lee,Data Analytics,Senior Data Analyst,2024-06-24,94228.87,9.9,Bachelor's,Seattle,2,Active
+EMP-01461,Aditi,Mehta,Data Analytics,Data Analyst,2018-01-03,91187.5,3.8,Bachelor's,Atlanta,3,Active
+EMP-01314,David,Jones,Data Analytics,Data Analyst,2024-11-30,90047.67,3.6,Master's,Boston,4,Active
+EMP-01226,Rhea,Davis,Data Analytics,Senior Data Analyst,2025-03-28,87916.16,8.6,PhD,Chicago,3,Active
+EMP-01617,Rahul,Clark,Data Analytics,Data Analyst,2023-05-23,85054.96,4.8,Bachelor's,Seattle,3,Active
+EMP-01506,Pooja,Reddy,Data Analytics,Data Analyst,2023-01-16,83748.22,2.4,High School,Dallas,2,Active
+EMP-01365,David,Jones,Data Analytics,Data Analyst,2019-08-10,83675.49,3.2,High School,Austin,2,Active
+EMP-01242,Jessica,Clark,Data Analytics,Data Analyst,2019-07-18,83671.92,2.9,Bachelor's,Chicago,3,Active
+EMP-01023,Amit,Wilson,Data Analytics,Data Analyst,2023-12-13,82480.44,4.2,Bachelor's,New York,4,Active
+EMP-01476,Robert,Mehta,Data Analytics,Data Analyst,2024-08-29,82303.03,4.0,Bachelor's,San Francisco,4,Active
+EMP-01318,Priya,Lee,Data Analytics,Data Analyst,2024-12-13,81778.32,4.1,Bachelor's,Atlanta,3,Active
+EMP-01454,Pooja,Mishra,Data Analytics,Data Analyst,2020-10-10,81478.12,4.8,High School,Atlanta,3,Active
+EMP-02004,Rahul,Taylor,Data Analytics,Junior Data Analyst,2025-05-02,80181.56,0.6,Bachelor's,Dallas,5,Terminated
+EMP-01817,Mia,Kumar,Data Analytics,Junior Data Analyst,2025-03-13,79248.3,0.1,Master's,Atlanta,3,Active
+EMP-01012,Neha,Mishra,Data Analytics,Data Analyst,2021-01-10,78500.0,3.8,Bachelor's,Austin,2,Active
+EMP-01626,Neha,Mehta,Data Analytics,Data Analyst,2018-08-29,78375.39,4.8,Bachelor's,Chicago,4,Active
+EMP-01967,Emily,Smith,Data Analytics,Data Analyst,2021-02-01,77356.17,4.5,Bachelor's,Boston,4,Active
+EMP-01750,James,Iyer,Data Analytics,Data Analyst,2020-10-19,76993.84,2.8,Master's,Seattle,3,Active
+EMP-01779,Neha,Verma,Data Analytics,Junior Data Analyst,2021-08-25,76812.47,2.0,Master's,Dallas,4,Active
+EMP-01064,Jessica,Johnson,Data Analytics,Junior Data Analyst,2021-02-17,76430.81,2.9,Master's,Seattle,1,Active
+EMP-01836,Rahul,Anderson,Data Analytics,Junior Data Analyst,2021-10-01,76301.34,2.3,Bachelor's,Seattle,2,On Leave
+EMP-01716,Aditi,Williams,Data Analytics,Junior Data Analyst,2024-10-20,75726.13,0.6,Master's,Dallas,4,Terminated
+EMP-01806,Pooja,Clark,Data Analytics,Data Analyst,2024-04-06,75708.02,3.3,Bachelor's,Seattle,3,Active
+EMP-01490,Kavita,Sharma,Data Analytics,Junior Data Analyst,2018-02-20,73637.67,2.6,Bachelor's,Austin,3,Active
+EMP-01885,Rohan,Singh,Data Analytics,Junior Data Analyst,2025-02-10,69752.2,2.1,Bachelor's,Seattle,2,Active
+EMP-01929,Ananya,Anderson,Data Analytics,Junior Data Analyst,2022-05-25,69147.76,0.3,Bachelor's,Chicago,5,Active
+EMP-01286,Emma,Rao,Data Analytics,Junior Data Analyst,2019-07-23,67824.59,3.0,Bachelor's,Austin,4,Active
+EMP-01048,Isabella,Reddy,Data Analytics,Junior Data Analyst,2023-09-04,66802.73,1.6,Bachelor's,Boston,4,Active
+EMP-01169,Mia,Williams,Data Analytics,Data Analyst,2021-12-14,65882.65,4.4,Master's,Austin,4,Active
+EMP-01605,Sarah,Nair,Data Analytics,Junior Data Analyst,2024-08-08,65821.09,1.2,Master's,Boston,2,Active
+EMP-01293,Daniel,Williams,Data Analytics,Junior Data Analyst,2025-02-14,65417.32,0.8,Bachelor's,Boston,4,Active
+EMP-01466,Kavita,Jackson,Data Analytics,Junior Data Analyst,2021-11-08,65195.72,0.0,High School,San Francisco,3,Active
+EMP-01896,Jessica,Singh,Data Analytics,Junior Data Analyst,2020-01-01,64463.26,0.3,Bachelor's,Chicago,4,Active
+EMP-01561,Rhea,Nair,Data Analytics,Junior Data Analyst,2025-08-30,63973.47,1.3,Master's,Atlanta,3,Active
+EMP-01699,Olivia,Iyer,Data Analytics,Junior Data Analyst,2024-02-05,63710.73,1.7,Bachelor's,Dallas,3,Terminated
+EMP-01973,James,Mehta,Data Analytics,Junior Data Analyst,2022-06-22,61531.46,0.5,Master's,Dallas,3,Active
+EMP-01100,Neha,Brown,Data Analytics,Junior Data Analyst,2021-07-01,60368.69,1.7,Bachelor's,Atlanta,2,Active
+EMP-01089,Robert,Lee,Data Analytics,Junior Data Analyst,2021-05-08,60294.39,2.8,PhD,Atlanta,1,Terminated
+EMP-01851,Alexander,Lee,Data Analytics,Junior Data Analyst,2024-01-13,59786.11,1.0,Bachelor's,Austin,4,Active
+EMP-02001,Rhea,Nair,Data Analytics,Junior Data Analyst,2024-08-25,58297.35,0.6,Bachelor's,Austin,3,Active
+EMP-01751,Amit,Reddy,Data Analytics,Junior Data Analyst,2025-07-31,57998.25,2.8,Bachelor's,Dallas,4,Active
+EMP-01448,Siddharth,Brown,Data Analytics,Junior Data Analyst,2021-11-28,56454.79,1.3,Master's,San Francisco,3,Active
+EMP-01841,Pooja,Miller,Data Analytics,Junior Data Analyst,2018-07-21,55740.61,1.4,Master's,Atlanta,3,Active
+EMP-01887,Robert,Sihag,Data Analytics,Data Analyst,2024-05-05,55412.67,5.6,Master's,Chicago,3,Active
+EMP-01517,Olivia,Clark,Data Analytics,Junior Data Analyst,2022-10-14,54682.95,1.1,Bachelor's,Chicago,3,Active
+EMP-01925,Neha,Johnson,Data Analytics,Junior Data Analyst,2024-12-26,53710.62,0.0,Master's,San Francisco,1,Active
+EMP-01673,James,Williams,Data Analytics,Junior Data Analyst,2022-03-16,53373.12,2.7,Master's,Dallas,3,Active
+EMP-01372,Alexander,Wilson,Data Analytics,Junior Data Analyst,2020-02-20,51484.24,1.6,Bachelor's,New York,3,On Leave
+EMP-01804,Amit,Wilson,Data Analytics,Junior Data Analyst,2023-08-10,51429.49,0.7,Bachelor's,San Francisco,2,Active
+EMP-01922,Jessica,Martin,Data Analytics,Junior Data Analyst,2025-05-23,50340.06,0.3,Master's,Boston,3,Active
+EMP-01544,Neha,Jackson,Data Analytics,Junior Data Analyst,2018-05-17,34548.56,2.4,Master's,Boston,3,Active
+EMP-01020,Aarav,Mehta,Engineering,VP of Engineering,2020-12-28,240000.0,20.8,High School,Seattle,3,Active
+EMP-01103,Daniel,Moore,Engineering,VP of Engineering,2023-09-04,240000.0,15.7,Bachelor's,Seattle,2,Active
+EMP-01123,Rohan,Thomas,Engineering,Engineering Manager,2024-12-08,240000.0,12.8,Master's,Austin,3,Active
+EMP-01161,Siddharth,Thomas,Engineering,Engineering Manager,2020-01-08,240000.0,13.5,High School,Chicago,4,Active
+EMP-01170,Rhea,Smith,Engineering,VP of Engineering,2025-05-24,240000.0,19.6,Bachelor's,Chicago,3,Active
+EMP-01179,Kavita,Gupta,Engineering,VP of Engineering,2025-11-11,240000.0,20.2,Bachelor's,Boston,3,Active
+EMP-01196,Ananya,Clark,Engineering,VP of Engineering,2018-10-29,240000.0,21.1,High School,San Francisco,4,Active
+EMP-01235,Rahul,Mishra,Engineering,VP of Engineering,2022-12-05,240000.0,16.4,Bachelor's,Chicago,3,Active
+EMP-01246,Alexander,Williams,Engineering,VP of Engineering,2020-08-16,240000.0,19.8,Master's,Austin,3,Active
+EMP-01297,Aditi,Clark,Engineering,VP of Engineering,2025-03-14,240000.0,17.5,Bachelor's,Boston,5,Active
+EMP-01317,Ethan,Smith,Engineering,VP of Engineering,2024-06-27,240000.0,19.8,Master's,Austin,2,Active
+EMP-01322,Arjun,Jones,Engineering,VP of Engineering,2022-03-24,240000.0,16.8,PhD,Seattle,2,Active
+EMP-01332,Pooja,Sharma,Engineering,Engineering Manager,2019-10-09,240000.0,15.8,Bachelor's,Atlanta,4,Active
+EMP-01373,Emily,Anderson,Engineering,VP of Engineering,2018-06-11,240000.0,18.0,Master's,San Francisco,2,Active
+EMP-01399,Jessica,Anderson,Engineering,VP of Engineering,2025-09-24,240000.0,13.4,Bachelor's,San Francisco,3,Active
+EMP-01404,Amit,Anderson,Engineering,VP of Engineering,2019-09-24,240000.0,19.8,Master's,Atlanta,4,Active
+EMP-01436,Mia,Jones,Engineering,Engineering Manager,2022-05-27,240000.0,11.1,Bachelor's,San Francisco,2,Active
+EMP-01475,Olivia,Williams,Engineering,VP of Engineering,2020-09-07,240000.0,12.5,Master's,Dallas,3,Active
+EMP-01566,James,Anderson,Engineering,VP of Engineering,2024-10-30,240000.0,16.9,Bachelor's,Dallas,3,Active
+EMP-01580,Arjun,Rao,Engineering,VP of Engineering,2020-04-26,240000.0,14.3,Master's,Boston,4,Active
+EMP-01599,Mia,Miller,Engineering,VP of Engineering,2021-07-07,240000.0,21.9,Bachelor's,New York,4,Active
+EMP-01610,Rahul,Anderson,Engineering,VP of Engineering,2023-12-31,240000.0,14.6,Master's,New York,3,Active
+EMP-01611,Priya,Reddy,Engineering,VP of Engineering,2018-07-17,240000.0,20.4,Bachelor's,San Francisco,3,Active
+EMP-01656,Amit,Patel,Engineering,VP of Engineering,2020-12-29,240000.0,12.6,Master's,Chicago,3,Active
+EMP-01685,Olivia,Williams,Engineering,VP of Engineering,2025-08-06,240000.0,13.4,Bachelor's,Seattle,4,Active
+EMP-01706,David,Reddy,Engineering,VP of Engineering,2025-02-08,240000.0,21.7,Bachelor's,Boston,3,Active
+EMP-01801,Emma,Patel,Engineering,VP of Engineering,2019-04-08,240000.0,14.2,Bachelor's,Austin,3,Active
+EMP-01831,David,Verma,Engineering,VP of Engineering,2024-03-17,240000.0,20.2,High School,Chicago,5,Active
+EMP-01845,Vikram,Mehta,Engineering,VP of Engineering,2022-02-05,240000.0,16.1,Bachelor's,Seattle,3,Active
+EMP-01947,Rhea,Iyer,Engineering,VP of Engineering,2021-05-12,240000.0,20.8,Bachelor's,Boston,2,Active
+EMP-01991,Ananya,Jackson,Engineering,VP of Engineering,2018-05-23,240000.0,14.6,Bachelor's,San Francisco,3,Active
+EMP-01126,Arjun,Smith,Engineering,VP of Engineering,2020-09-09,236860.96,12.8,Bachelor's,Chicago,2,Active
+EMP-01547,Jessica,Lee,Engineering,VP of Engineering,2025-05-01,235424.12,12.3,Bachelor's,Chicago,3,Active
+EMP-01056,Rohan,Gupta,Engineering,VP of Engineering,2024-02-13,231760.12,21.0,High School,New York,4,Active
+EMP-01573,Emma,Patel,Engineering,Engineering Manager,2018-09-26,228748.48,14.3,Bachelor's,Boston,3,Active
+EMP-01240,Sarah,Anderson,Engineering,VP of Engineering,2019-06-08,228689.86,19.9,Bachelor's,San Francisco,3,Active
+EMP-01158,Michael,Rao,Engineering,VP of Engineering,2019-02-08,228503.58,12.9,Master's,San Francisco,2,Terminated
+EMP-01501,Priya,Chopra,Engineering,VP of Engineering,2018-06-29,225522.28,14.8,Master's,Austin,3,Active
+EMP-01907,Aarav,Kumar,Engineering,VP of Engineering,2018-10-05,225096.13,14.8,Bachelor's,Boston,2,Active
+EMP-01647,Mia,Sharma,Engineering,Engineering Manager,2024-03-16,223392.58,13.9,High School,Atlanta,4,Active
+EMP-01827,Emma,Thomas,Engineering,VP of Engineering,2021-08-17,223192.91,16.3,Bachelor's,Austin,3,Active
+EMP-01819,Aarav,Iyer,Engineering,VP of Engineering,2018-11-24,222722.72,16.9,Bachelor's,Dallas,3,Active
+EMP-01300,Amit,Jones,Engineering,VP of Engineering,2021-11-15,221335.55,15.2,Master's,Atlanta,2,Active
+EMP-01638,Aarav,Singh,Engineering,Engineering Manager,2025-02-24,220886.52,15.7,Bachelor's,Boston,3,Active
+EMP-01113,Siddharth,Brown,Engineering,VP of Engineering,2023-04-23,217575.03,17.8,Bachelor's,Seattle,2,Active
+EMP-01651,Pooja,Thomas,Engineering,Engineering Manager,2023-09-30,217441.44,13.6,Master's,Boston,3,Active
+EMP-01326,Ethan,Davis,Engineering,Engineering Manager,2021-01-25,215710.88,15.5,Master's,Boston,3,Active
+EMP-01296,Rahul,Smith,Engineering,VP of Engineering,2024-06-01,213332.69,14.1,Bachelor's,Atlanta,3,Active
+EMP-01159,Alexander,Joshi,Engineering,VP of Engineering,2018-04-29,213026.68,15.0,PhD,New York,3,Active
+EMP-01418,Rohan,Kumar,Engineering,Engineering Manager,2020-01-07,212564.67,16.0,PhD,New York,4,Active
+EMP-01383,Isabella,Joshi,Engineering,VP of Engineering,2019-11-25,212508.01,19.9,Bachelor's,Chicago,3,Terminated
+EMP-01263,Siddharth,Reddy,Engineering,Engineering Manager,2021-09-23,211196.98,13.9,Bachelor's,Chicago,4,Active
+EMP-01835,Kunal,Clark,Engineering,VP of Engineering,2019-01-26,210794.42,19.0,Bachelor's,Boston,3,Active
+EMP-01344,Aarav,Smith,Engineering,VP of Engineering,2020-08-25,210311.37,15.6,PhD,New York,4,Active
+EMP-01661,Priya,Sharma,Engineering,VP of Engineering,2024-12-16,209233.32,14.5,Master's,Dallas,5,Active
+EMP-02007,Aarav,Bhatia,Engineering,VP of Engineering,2021-06-12,208686.4,12.5,Bachelor's,San Francisco,3,Active
+EMP-01941,Sophia,Miller,Engineering,Engineering Manager,2019-12-10,208297.06,13.6,Master's,San Francisco,3,Active
+EMP-01980,David,Sharma,Engineering,VP of Engineering,2018-10-06,206003.01,12.1,Master's,New York,4,On Leave
+EMP-01714,Rahul,Nair,Engineering,Engineering Manager,2019-07-06,200519.17,12.7,PhD,New York,3,Active
+EMP-01857,David,Clark,Engineering,Engineering Manager,2020-02-03,200204.05,12.3,Bachelor's,Austin,3,Active
+EMP-01731,Olivia,Nair,Engineering,VP of Engineering,2020-07-30,197764.21,13.2,Master's,Dallas,3,Active
+EMP-01458,Daniel,Gupta,Engineering,Engineering Manager,2022-10-26,195391.46,11.2,High School,Austin,4,Active
+EMP-01484,Rohan,Martin,Engineering,Engineering Manager,2021-06-20,190282.82,12.9,Bachelor's,Chicago,4,On Leave
+EMP-01144,Neha,Brown,Engineering,Engineering Manager,2022-07-30,189675.51,8.1,Bachelor's,San Francisco,4,Active
+EMP-01609,Arjun,Verma,Engineering,Engineering Manager,2019-05-20,189402.62,12.0,Bachelor's,Seattle,2,Active
+EMP-01390,Siddharth,Kumar,Engineering,Engineering Manager,2021-12-22,188804.25,12.2,Master's,Boston,3,Active
+EMP-01267,David,Brown,Engineering,Engineering Manager,2024-02-03,188643.56,11.2,Master's,Dallas,3,Active
+EMP-01709,Mia,Lee,Engineering,Engineering Manager,2019-07-24,185312.85,8.1,Bachelor's,Dallas,3,Active
+EMP-02008,Isabella,Joshi,Engineering,Engineering Manager,2019-03-12,184033.91,8.5,Bachelor's,San Francisco,2,Active
+EMP-01030,Aditi,Rao,Engineering,Engineering Manager,2018-10-18,182455.5,9.8,Master's,New York,3,Active
+EMP-01346,Rohan,Williams,Engineering,Senior Software Engineer,2020-06-16,181445.43,9.7,Bachelor's,Chicago,5,Active
+EMP-01774,Siddharth,Smith,Engineering,VP of Engineering,2018-11-24,180754.01,19.0,Bachelor's,Austin,3,Active
+EMP-01140,Olivia,Sharma,Engineering,VP of Engineering,2023-03-08,180350.1,20.7,Master's,Atlanta,3,Active
+EMP-01879,Olivia,Sihag,Engineering,Engineering Manager,2025-01-27,179886.82,11.1,Master's,New York,3,Active
+EMP-01468,Ananya,Reddy,Engineering,Senior Software Engineer,2021-05-10,178142.33,8.2,Master's,Chicago,3,Active
+EMP-01201,Sophia,Jones,Engineering,VP of Engineering,2019-09-18,178089.65,14.5,Master's,Dallas,3,On Leave
+EMP-01926,Arjun,Davis,Engineering,Engineering Manager,2019-08-03,177299.06,10.5,Bachelor's,Boston,5,Active
+EMP-01583,Sophia,Anderson,Engineering,Senior Software Engineer,2020-06-12,177126.34,8.8,Master's,Dallas,3,Active
+EMP-01961,Isabella,Singh,Engineering,Engineering Manager,2018-12-29,174303.42,15.1,Bachelor's,Austin,4,Active
+EMP-01244,Jessica,Nair,Engineering,Engineering Manager,2019-10-27,173675.42,11.0,Master's,Chicago,2,Active
+EMP-01301,Pooja,Wilson,Engineering,Engineering Manager,2021-07-31,172835.9,12.5,Bachelor's,Austin,2,Active
+EMP-01391,Olivia,Singh,Engineering,Senior Software Engineer,2023-02-24,172478.68,11.8,Bachelor's,Austin,3,Active
+EMP-01668,Kunal,Gupta,Engineering,Engineering Manager,2024-02-03,170169.61,9.3,Bachelor's,Atlanta,3,Active
+EMP-01593,Vikram,Rao,Engineering,Senior Software Engineer,2021-06-11,169480.41,7.3,Master's,Atlanta,3,Active
+EMP-01838,Robert,Patel,Engineering,Senior Software Engineer,2021-07-31,167065.9,9.1,Master's,Chicago,3,Active
+EMP-01729,Arjun,Thomas,Engineering,Engineering Manager,2023-05-31,164007.83,14.3,Master's,Chicago,3,Active
+EMP-01903,Pooja,Clark,Engineering,Engineering Manager,2023-08-01,163245.26,13.8,Bachelor's,Dallas,2,Active
+EMP-01111,William,Clark,Engineering,Engineering Manager,2025-09-29,162848.7,14.1,Bachelor's,Dallas,4,Active
+EMP-01273,Sarah,Jackson,Engineering,Engineering Manager,2019-11-14,162420.17,13.7,Bachelor's,Dallas,2,Active
+EMP-01153,Robert,Chopra,Engineering,DevOps Engineer,2019-06-02,161459.06,8.8,Bachelor's,Seattle,2,Active
+EMP-01906,William,Sihag,Engineering,Senior Software Engineer,2025-02-24,160900.21,8.1,Bachelor's,Austin,3,Active
+EMP-01156,Olivia,Singh,Engineering,Senior Software Engineer,2023-12-26,160542.8,11.1,Bachelor's,Atlanta,2,Active
+EMP-01634,Sneha,Clark,Engineering,Senior Software Engineer,2021-02-13,159984.65,7.4,Bachelor's,New York,4,Active
+EMP-01826,Neha,Jackson,Engineering,Senior Software Engineer,2024-03-03,159604.49,11.4,Bachelor's,Seattle,2,Active
+EMP-01129,Sneha,Rao,Engineering,Senior Software Engineer,2025-01-04,157826.33,10.7,Bachelor's,Austin,3,Active
+EMP-01853,Robert,Sihag,Engineering,Senior Software Engineer,2021-03-09,157651.92,7.0,Bachelor's,Austin,3,Active
+EMP-01772,Michael,Johnson,Engineering,Engineering Manager,2021-01-16,155853.25,13.2,Bachelor's,Dallas,4,Active
+EMP-01091,Aditi,Anderson,Engineering,Senior Software Engineer,2022-07-15,155472.55,10.0,Bachelor's,Chicago,3,Active
+EMP-01578,Kunal,Lee,Engineering,Engineering Manager,2021-11-11,155171.13,12.4,PhD,Chicago,3,Active
+EMP-01809,Mia,Kumar,Engineering,Engineering Manager,2021-11-25,154156.26,9.5,Master's,Seattle,3,Active
+EMP-01565,Ananya,Reddy,Engineering,Senior Software Engineer,2021-11-09,153032.74,11.2,Bachelor's,Atlanta,2,Active
+EMP-01893,Alexander,Singh,Engineering,Engineering Manager,2020-09-29,152812.33,12.8,High School,Boston,4,Active
+EMP-01854,Emily,Patel,Engineering,DevOps Engineer,2018-02-04,152069.09,7.3,High School,San Francisco,4,Active
+EMP-01248,Isabella,Williams,Engineering,DevOps Engineer,2022-09-11,151620.11,6.5,Bachelor's,Chicago,4,Active
+EMP-01259,Siddharth,Chopra,Engineering,Senior Software Engineer,2024-11-23,150965.6,8.6,Bachelor's,Seattle,3,Active
+EMP-01142,Priya,Iyer,Engineering,Senior Software Engineer,2021-03-25,150478.83,9.3,Master's,Dallas,3,Active
+EMP-01693,Mia,Jackson,Engineering,Senior Software Engineer,2021-06-06,150443.57,9.7,Bachelor's,Chicago,2,Active
+EMP-01586,Emily,Jones,Engineering,Senior Software Engineer,2025-12-22,150089.05,7.6,Bachelor's,Boston,2,Active
+EMP-01545,Aditi,Jones,Engineering,Senior Software Engineer,2018-10-31,149282.83,11.7,Bachelor's,Seattle,4,Active
+EMP-01670,Jessica,Wilson,Engineering,Senior Software Engineer,2024-12-07,147781.3,7.3,Bachelor's,Dallas,3,Active
+EMP-01784,Aarav,Nair,Engineering,Senior Software Engineer,2024-01-01,147602.67,7.7,High School,New York,4,Active
+EMP-01487,Rohan,Verma,Engineering,Senior Software Engineer,2021-01-19,147599.29,10.8,Bachelor's,San Francisco,3,Active
+EMP-01704,Sneha,Smith,Engineering,Senior Software Engineer,2025-07-01,147287.84,7.4,Bachelor's,Austin,3,Active
+EMP-01043,Neha,Patel,Engineering,Engineering Manager,2020-02-01,146233.22,8.6,Bachelor's,San Francisco,5,Active
+EMP-01337,Ananya,Miller,Engineering,Senior Software Engineer,2025-03-11,145432.93,8.7,Master's,Dallas,1,Active
+EMP-01285,Sneha,Williams,Engineering,Senior Software Engineer,2025-12-25,144202.07,11.1,Bachelor's,Chicago,3,Active
+EMP-01725,Michael,Thomas,Engineering,Senior Software Engineer,2025-12-14,143991.55,7.1,Bachelor's,New York,4,Active
+EMP-01441,Neha,Clark,Engineering,Senior Software Engineer,2021-07-12,143137.35,6.8,Master's,Dallas,2,Active
+EMP-01348,William,Lee,Engineering,Engineering Manager,2020-06-13,142222.91,14.4,Bachelor's,Austin,4,Active
+EMP-01217,Aarav,Iyer,Engineering,Senior Software Engineer,2019-07-17,141653.53,11.7,Master's,Boston,2,Active
+EMP-01166,James,Martin,Engineering,Senior Software Engineer,2022-04-25,141559.67,7.2,Bachelor's,Dallas,4,Active
+EMP-01357,Emma,Anderson,Engineering,DevOps Engineer,2022-03-27,140547.72,8.3,Bachelor's,Atlanta,3,Active
+EMP-01978,Jessica,Johnson,Engineering,Senior Software Engineer,2020-11-11,140207.35,10.8,High School,Atlanta,3,Active
+EMP-01302,Isabella,Mehta,Engineering,Senior Software Engineer,2019-08-01,139709.3,8.7,Bachelor's,San Francisco,4,Active
+EMP-01899,Sophia,Gupta,Engineering,Senior Software Engineer,2019-05-15,139591.42,8.8,PhD,Boston,3,Terminated
+EMP-01785,Mia,Lee,Engineering,Senior Software Engineer,2022-10-30,139477.15,6.1,Master's,Boston,5,Active
+EMP-01160,David,Patel,Engineering,Senior Software Engineer,2022-10-31,139469.29,8.2,Master's,Chicago,3,Active
+EMP-01057,Emma,Chopra,Engineering,DevOps Engineer,2021-06-16,138246.08,4.6,Bachelor's,Seattle,3,Active
+EMP-01496,Aarav,Wilson,Engineering,Software Engineer II,2021-05-29,138230.45,4.2,Bachelor's,Austin,4,Active
+EMP-01108,Isabella,Anderson,Engineering,Senior Account Executive,2021-08-24,137178.1,5.1,Master's,Chicago,3,Active
+EMP-01431,Kunal,Joshi,Engineering,Senior Software Engineer,2023-03-08,136128.23,9.4,High School,Austin,2,Active
+EMP-01875,Sneha,Bhatia,Engineering,DevOps Engineer,2023-06-30,135777.76,8.3,Master's,Seattle,2,On Leave
+EMP-01114,Sophia,Miller,Engineering,Senior Software Engineer,2021-01-14,135179.49,10.2,Bachelor's,Boston,3,Active
+EMP-01429,David,Gupta,Engineering,Senior Software Engineer,2025-12-21,134208.24,6.3,Bachelor's,San Francisco,5,Active
+EMP-01791,Emily,Clark,Engineering,Software Engineer II,2019-09-16,133916.89,4.3,Master's,New York,4,Active
+EMP-01434,Arjun,Iyer,Engineering,Senior Software Engineer,2018-09-14,133511.8,10.5,High School,San Francisco,2,Active
+EMP-01902,Sophia,Jones,Engineering,Senior Software Engineer,2024-12-27,133306.16,9.2,Master's,Seattle,3,Active
+EMP-01488,James,Gupta,Engineering,DevOps Engineer,2022-01-15,132399.35,6.3,Master's,New York,3,Active
+EMP-01944,Robert,Jones,Engineering,DevOps Engineer,2018-09-09,131787.9,7.2,Bachelor's,San Francisco,4,Active
+EMP-01666,Rahul,Chopra,Engineering,Senior Software Engineer,2025-01-05,131182.63,9.6,Bachelor's,Boston,5,Active
+EMP-01117,Ananya,Kumar,Engineering,Senior Software Engineer,2020-01-05,130374.4,7.4,Bachelor's,Boston,3,Active
+EMP-01205,Michael,Brown,Engineering,Senior Software Engineer,2023-09-10,129529.33,6.6,Bachelor's,Austin,4,Active
+EMP-01477,Aarav,Wilson,Engineering,Senior Software Engineer,2024-05-17,129527.73,6.8,High School,Atlanta,4,Active
+EMP-01498,Amit,Sharma,Engineering,DevOps Engineer,2024-01-28,129315.75,4.1,Bachelor's,Seattle,5,Active
+EMP-01007,Rahul,Martin,Engineering,Engineering Manager,2022-03-31,128500.0,9.0,Bachelor's,San Francisco,3,Active
+EMP-01008,Michael,Wilson,Engineering,Engineering Manager,2018-10-12,128500.0,9.5,Bachelor's,New York,1,Active
+EMP-01768,Rhea,Bhatia,Engineering,Senior Software Engineer,2025-07-20,128095.07,8.1,PhD,Dallas,3,Active
+EMP-01788,Robert,Rao,Engineering,Senior Software Engineer,2025-01-05,127797.93,6.5,PhD,Austin,3,Active
+EMP-01236,Emma,Wilson,Engineering,Senior Software Engineer,2021-10-17,127792.01,8.3,Bachelor's,New York,3,Active
+EMP-01116,Kunal,Kumar,Engineering,Software Engineer II,2021-02-06,127483.43,6.0,Bachelor's,Boston,4,Active
+EMP-01680,James,Thomas,Engineering,DevOps Engineer,2022-07-15,126911.57,6.3,Bachelor's,Atlanta,2,Active
+EMP-01480,Michael,Thomas,Engineering,DevOps Engineer,2018-12-04,125694.49,7.5,Bachelor's,Chicago,3,Active
+EMP-01681,David,Verma,Engineering,DevOps Engineer,2023-12-31,125391.78,7.4,Bachelor's,New York,5,Terminated
+EMP-01343,Robert,Mishra,Engineering,DevOps Engineer,2021-09-12,123538.87,7.8,Master's,Boston,3,Active
+EMP-01635,Kavita,Anderson,Engineering,DevOps Engineer,2018-11-19,123136.26,8.1,Bachelor's,Dallas,4,Active
+EMP-01888,Neha,Chopra,Engineering,Software Engineer II,2018-07-30,122945.81,6.1,PhD,Atlanta,3,Active
+EMP-01884,Isabella,Kumar,Engineering,DevOps Engineer,2021-08-20,122831.66,4.5,PhD,Chicago,3,Active
+EMP-01700,Amit,Wilson,Engineering,DevOps Engineer,2024-08-12,122714.41,5.1,Master's,Boston,4,Active
+EMP-01356,Michael,Thomas,Engineering,Software Engineer II,2025-03-12,122184.12,6.1,Bachelor's,Atlanta,4,Terminated
+EMP-01252,Daniel,Verma,Engineering,DevOps Engineer,2023-08-19,121768.44,4.3,Bachelor's,Seattle,4,Active
+EMP-01352,Alexander,Patel,Engineering,DevOps Engineer,2022-08-29,121506.41,4.7,Bachelor's,Dallas,2,Active
+EMP-01090,William,Rao,Engineering,DevOps Engineer,2022-11-21,121502.82,5.1,Master's,Dallas,3,Terminated
+EMP-01735,Rahul,Anderson,Engineering,DevOps Engineer,2023-11-05,120210.04,7.1,Master's,Boston,3,Active
+EMP-01870,Kavita,Rao,Engineering,Software Engineer II,2022-01-11,119013.9,5.7,Master's,San Francisco,4,Active
+EMP-01861,Priya,Smith,Engineering,DevOps Engineer,2018-05-01,118582.32,8.5,Bachelor's,Boston,3,Active
+EMP-01891,Isabella,Clark,Engineering,DevOps Engineer,2018-01-24,118409.18,6.7,Bachelor's,Dallas,3,Terminated
+EMP-01385,Aarav,Thomas,Engineering,Software Engineer II,2020-08-05,117913.31,6.4,Bachelor's,San Francisco,3,Active
+EMP-01039,William,Clark,Engineering,DevOps Engineer,2022-07-01,117800.61,5.1,High School,New York,2,Active
+EMP-01467,Sophia,Nair,Engineering,DevOps Engineer,2022-04-19,117174.18,4.4,Master's,San Francisco,2,Active
+EMP-01897,Michael,Bhatia,Engineering,DevOps Engineer,2022-01-15,117156.19,7.7,Master's,New York,3,Active
+EMP-01752,Aarav,Sihag,Engineering,DevOps Engineer,2021-07-15,116738.87,5.9,Bachelor's,Dallas,4,On Leave
+EMP-01084,Siddharth,Johnson,Engineering,DevOps Engineer,2021-03-16,116181.16,4.4,PhD,Austin,3,Active
+EMP-01180,William,Mehta,Engineering,Software Engineer II,2018-06-02,115278.68,3.2,Master's,Boston,2,Active
+EMP-01608,Rhea,Joshi,Engineering,DevOps Engineer,2020-07-07,115014.48,4.1,Master's,Chicago,2,Active
+EMP-01708,James,Anderson,Engineering,Software Engineer II,2021-12-16,114870.68,5.1,Bachelor's,Seattle,3,Active
+EMP-01025,Siddharth,Patel,Engineering,Software Engineer II,2018-11-19,114852.85,6.5,Bachelor's,San Francisco,3,Active
+EMP-01582,Aarav,Rao,Engineering,Senior Software Engineer,2021-06-05,114729.53,9.7,PhD,Boston,4,Active
+EMP-01601,Mia,Singh,Engineering,Software Engineer II,2025-02-07,114668.68,5.5,Master's,Atlanta,4,Active
+EMP-01829,Alexander,Jackson,Engineering,DevOps Engineer,2018-05-22,114224.37,4.0,Bachelor's,Boston,4,Active
+EMP-01176,Emma,Singh,Engineering,DevOps Engineer,2024-01-07,113993.08,4.1,Bachelor's,San Francisco,3,Active
+EMP-01227,Siddharth,Reddy,Engineering,Software Engineer II,2019-12-12,113875.45,4.0,Bachelor's,Chicago,2,Active
+EMP-01559,Siddharth,Lee,Engineering,Senior Software Engineer,2018-05-23,113717.67,6.5,PhD,Chicago,4,Active
+EMP-01132,Alexander,Mehta,Engineering,DevOps Engineer,2025-11-06,113412.54,7.4,Bachelor's,Atlanta,3,Active
+EMP-01748,Sneha,Bhatia,Engineering,DevOps Engineer,2020-06-14,113380.46,5.6,Bachelor's,Boston,1,Active
+EMP-01977,Ananya,Davis,Engineering,DevOps Engineer,2025-04-24,113139.4,7.1,Master's,Boston,3,Active
+EMP-01371,Robert,Mishra,Engineering,Senior Software Engineer,2025-04-02,112743.51,7.2,High School,San Francisco,1,Active
+EMP-01794,Jessica,Thomas,Engineering,Senior Software Engineer,2023-08-04,112497.77,10.7,PhD,Seattle,2,Active
+EMP-01744,James,Jackson,Engineering,DevOps Engineer,2020-09-23,111824.1,6.8,Bachelor's,Seattle,2,Active
+EMP-01411,William,Brown,Engineering,DevOps Engineer,2022-01-19,111072.88,7.9,Bachelor's,Boston,3,Active
+EMP-01915,Rahul,Johnson,Engineering,DevOps Engineer,2020-08-31,110773.51,4.4,High School,Seattle,2,Active
+EMP-01882,Isabella,Jackson,Engineering,Software Engineer I,2019-04-09,110181.53,3.2,Master's,Chicago,3,Active
+EMP-01137,Ethan,Davis,Engineering,DevOps Engineer,2025-07-07,110164.34,5.7,Master's,San Francisco,3,Active
+EMP-01163,Mia,Chopra,Engineering,Software Engineer II,2020-11-06,108857.16,4.8,PhD,Dallas,3,Active
+EMP-01058,Rahul,Davis,Engineering,Software Engineer II,2025-06-24,107573.92,5.7,Bachelor's,San Francisco,3,Active
+EMP-01859,Jessica,Clark,Engineering,DevOps Engineer,2018-03-17,107355.89,7.7,Master's,Seattle,1,Active
+EMP-01381,Michael,Chopra,Engineering,Software Engineer II,2022-04-05,107187.39,4.3,Bachelor's,Austin,5,Active
+EMP-01738,Neha,Sihag,Engineering,Senior Software Engineer,2018-01-02,106028.08,7.4,PhD,Chicago,5,Active
+EMP-01032,Emily,Clark,Engineering,Software Engineer II,2024-05-27,105744.11,5.2,Bachelor's,Dallas,3,Active
+EMP-01335,Kunal,Thomas,Engineering,Software Engineer II,2018-05-29,105469.83,6.7,Bachelor's,Atlanta,3,Active
+EMP-01028,Rhea,Brown,Engineering,DevOps Engineer,2025-04-15,105318.62,9.0,Bachelor's,Seattle,4,Active
+EMP-01717,Ethan,Joshi,Engineering,Software Engineer II,2024-09-27,105152.46,6.3,Bachelor's,Chicago,2,Active
+EMP-01093,Vikram,Moore,Engineering,Software Engineer II,2020-01-15,104703.23,6.5,Bachelor's,New York,3,Active
+EMP-01087,Sneha,Thomas,Engineering,DevOps Engineer,2023-03-24,104342.52,5.7,Bachelor's,Atlanta,2,Active
+EMP-01066,James,Sihag,Engineering,Software Engineer I,2021-11-16,103120.09,2.8,Bachelor's,Seattle,3,Active
+EMP-01535,Kavita,Bhatia,Engineering,DevOps Engineer,2025-09-21,102772.12,5.5,Master's,Boston,5,Active
+EMP-01948,Sophia,Davis,Engineering,Software Engineer I,2024-11-09,102431.51,2.7,Bachelor's,Atlanta,3,Active
+EMP-01272,Michael,Jones,Engineering,Software Engineer I,2025-05-31,102211.11,1.2,Master's,Boston,3,Active
+EMP-01797,James,Anderson,Engineering,Software Engineer I,2020-10-16,102082.96,1.4,Bachelor's,Atlanta,3,Active
+EMP-01521,Siddharth,Verma,Engineering,DevOps Engineer,2022-01-10,101794.72,7.9,PhD,Dallas,3,Active
+EMP-01147,Ethan,Mishra,Engineering,DevOps Engineer,2022-04-21,100305.83,6.8,Master's,Austin,3,Active
+EMP-01602,Olivia,Moore,Engineering,DevOps Engineer,2018-06-04,98998.24,5.9,Bachelor's,Austin,3,Active
+EMP-01909,Olivia,Verma,Engineering,Software Engineer II,2021-10-16,98187.49,3.8,Master's,Dallas,1,Active
+EMP-01872,Kunal,Anderson,Engineering,DevOps Engineer,2019-11-02,98008.34,6.4,Bachelor's,Austin,4,Active
+EMP-01420,William,Clark,Engineering,Software Engineer II,2020-09-18,97943.42,5.5,Bachelor's,Boston,1,Active
+EMP-01696,Ethan,Martin,Engineering,DevOps Engineer,2021-06-05,97547.61,5.8,High School,Dallas,4,Active
+EMP-01193,Sneha,Lee,Engineering,DevOps Engineer,2023-10-04,96737.44,7.9,Bachelor's,San Francisco,2,Active
+EMP-01575,Rhea,Kumar,Engineering,Software Engineer I,2023-02-13,95763.97,1.7,Master's,New York,3,Active
+EMP-01206,Amit,Lee,Engineering,Software Engineer II,2021-12-05,95739.36,6.4,PhD,Seattle,4,On Leave
+EMP-01009,Kavita,Williams,Engineering,Software Engineer I,2019-02-18,95200.0,3.6,Bachelor's,Atlanta,3,Active
+EMP-01013,David,Patel,Engineering,Software Engineer II,2021-07-16,95200.0,6.3,Master's,Atlanta,4,Active
+EMP-01762,Robert,Kumar,Engineering,Software Engineer II,2019-09-05,93634.49,6.2,PhD,Dallas,2,Terminated
+EMP-01379,Ethan,Jones,Engineering,Software Engineer II,2022-08-23,93630.6,4.5,High School,New York,4,Active
+EMP-01918,Ethan,Chopra,Engineering,Software Engineer II,2023-06-04,92740.8,4.4,Master's,Boston,4,Active
+EMP-01397,Kunal,Jones,Engineering,Software Engineer I,2024-08-01,91758.6,3.9,Bachelor's,Chicago,4,Active
+EMP-01511,James,Bhatia,Engineering,Software Engineer I,2023-01-27,91732.8,3.9,Bachelor's,Austin,3,Active
+EMP-01955,Mia,Moore,Engineering,Software Engineer II,2025-03-15,91545.68,3.3,Bachelor's,Atlanta,3,Active
+EMP-01040,Neha,Anderson,Engineering,Software Engineer I,2020-12-22,89911.02,4.0,Bachelor's,Dallas,3,Active
+EMP-01548,Sophia,Joshi,Engineering,Software Engineer I,2020-04-21,88127.93,1.3,Master's,Austin,1,Active
+EMP-01049,Pooja,Davis,Engineering,Software Engineer I,2022-02-22,87131.64,3.6,Master's,Boston,3,Active
+EMP-01505,David,Jones,Engineering,DevOps Engineer,2018-11-02,86818.43,5.4,Master's,Austin,1,Active
+EMP-01261,Sneha,Verma,Engineering,DevOps Engineer,2018-06-28,86597.48,8.4,Master's,Atlanta,3,Active
+EMP-01069,Emma,Moore,Engineering,Software Engineer I,2021-09-14,86547.44,3.8,Bachelor's,Seattle,3,Active
+EMP-01719,Sneha,Rao,Engineering,DevOps Engineer,2019-03-21,85771.28,5.9,Master's,New York,4,Active
+EMP-01400,Daniel,Patel,Engineering,Software Engineer I,2018-11-08,85553.57,2.3,Master's,Seattle,4,Active
+EMP-01288,Pooja,Singh,Engineering,Software Engineer I,2023-05-15,85016.25,1.9,Master's,Atlanta,2,Active
+EMP-01284,Kunal,Jackson,Engineering,Software Engineer I,2021-08-02,84752.03,3.4,High School,Seattle,3,Active
+EMP-01988,Robert,Miller,Engineering,Software Engineer I,2020-12-20,84489.25,1.8,Bachelor's,Chicago,3,Active
+EMP-01115,James,Rao,Engineering,Software Engineer I,2021-07-16,83478.83,3.2,Bachelor's,San Francisco,4,On Leave
+EMP-01319,Amit,Mishra,Engineering,Software Engineer I,2025-11-09,82476.37,2.7,Bachelor's,San Francisco,3,Active
+EMP-01514,Vikram,Smith,Engineering,Software Engineer I,2018-09-22,82134.5,1.1,Bachelor's,Austin,3,Active
+EMP-01803,Olivia,Mishra,Engineering,Software Engineer I,2024-07-08,80290.38,3.9,PhD,Dallas,3,Active
+EMP-01310,Emma,Williams,Engineering,Software Engineer I,2023-01-19,79385.15,2.2,Bachelor's,Boston,3,Active
+EMP-01029,Alexander,Jackson,Engineering,Software Engineer I,2018-09-20,78157.31,1.7,Bachelor's,Seattle,3,Active
+EMP-01018,Vikram,Patel,Engineering,Software Engineer I,2019-10-18,77772.72,1.5,Bachelor's,Atlanta,1,Active
+EMP-01539,Daniel,Jones,Engineering,Software Engineer II,2018-12-30,77427.12,5.5,High School,Seattle,1,Active
+EMP-01311,Rohan,Nair,Engineering,Software Engineer I,2021-10-20,75267.8,2.2,Bachelor's,Seattle,3,Active
+EMP-01189,Arjun,Iyer,Engineering,Software Engineer II,2019-08-28,75262.07,4.3,PhD,New York,5,Active
+EMP-01950,Aarav,Davis,Engineering,Software Engineer I,2018-05-08,75221.09,3.6,High School,Austin,4,Active
+EMP-01721,Rahul,Mehta,Engineering,Software Engineer I,2019-06-18,73295.84,2.4,Bachelor's,New York,4,Active
+EMP-01231,Isabella,Jackson,Engineering,Software Engineer I,2021-03-21,73273.09,1.2,Bachelor's,San Francisco,4,Active
+EMP-01833,Emma,Mishra,Engineering,Software Engineer II,2021-05-15,72723.11,4.0,Bachelor's,San Francisco,5,Active
+EMP-01753,Emily,Clark,Engineering,Software Engineer II,2023-09-25,71681.7,6.9,Master's,Boston,2,Active
+EMP-01065,Olivia,Miller,Engineering,Software Engineer I,2020-12-05,68779.12,1.3,Bachelor's,Chicago,3,Active
+EMP-01655,Michael,Moore,Engineering,Software Engineer I,2018-04-14,68714.44,2.6,Master's,Atlanta,4,Active
+EMP-01641,Emma,Jackson,Engineering,Software Engineer I,2025-05-22,67350.44,1.3,Bachelor's,Austin,1,Active
+EMP-01024,David,Clark,Engineering,Software Engineer I,2022-01-26,66822.61,1.3,Bachelor's,Boston,3,Active
+EMP-01309,Olivia,Wilson,Engineering,Software Engineer I,2024-05-24,66047.96,2.2,Master's,Austin,4,Active
+EMP-01793,Aarav,Rao,Engineering,Software Engineer I,2023-07-15,65806.77,1.5,Bachelor's,Austin,4,Active
+EMP-01512,Ananya,Martin,Engineering,Software Engineer I,2019-07-27,64986.56,3.4,Bachelor's,San Francisco,3,Terminated
+EMP-01921,Aarav,Brown,Engineering,Software Engineer I,2024-08-31,63860.55,3.1,Bachelor's,San Francisco,3,Active
+EMP-01081,Priya,Mishra,Engineering,Software Engineer I,2023-03-19,63832.8,2.4,Bachelor's,Seattle,3,Active
+EMP-01665,Neha,Smith,Engineering,Software Engineer I,2025-12-16,63705.97,2.0,Bachelor's,Chicago,3,Active
+EMP-01394,Aarav,Joshi,Engineering,Software Engineer I,2022-11-13,63462.12,2.5,Bachelor's,Seattle,4,Active
+EMP-01940,Sneha,Miller,Engineering,Software Engineer II,2024-08-17,59748.5,6.3,Bachelor's,Atlanta,2,Active
+EMP-01564,Aarav,Thomas,Engineering,Software Engineer I,2019-08-31,58938.44,2.2,Bachelor's,San Francisco,4,Active
+EMP-01121,Ethan,Mehta,Engineering,Software Engineer I,2018-10-31,58041.06,2.2,Bachelor's,New York,2,Active
+EMP-01532,Rohan,Wilson,Engineering,Software Engineer I,2025-06-05,55733.01,2.1,Bachelor's,Atlanta,5,Active
+EMP-01463,Emma,Smith,Engineering,Software Engineer I,2025-04-11,54858.18,2.1,PhD,Chicago,3,Active
+EMP-01181,Mia,Mehta,Engineering,Software Engineer I,2024-01-11,50199.77,1.7,Bachelor's,Chicago,4,Active
+EMP-01223,Isabella,Wilson,Engineering,Software Engineer I,2019-03-10,46990.62,2.3,Bachelor's,Austin,1,Active
+EMP-01858,Isabella,Verma,Engineering,Software Engineer I,2023-12-09,45537.88,1.7,Bachelor's,Boston,2,Active
+EMP-01331,Kavita,Patel,Engineering,Software Engineer I,2023-04-19,44557.63,2.2,Master's,San Francisco,2,Active
+EMP-01127,Sneha,Joshi,Engineering,Software Engineer I,2025-09-24,36418.61,2.2,PhD,Dallas,2,Active
+EMP-01059,Daniel,Thomas,Finance,Chief Financial Officer,2020-08-27,240000.0,22.2,Bachelor's,Chicago,4,Active
+EMP-01110,Emily,Sharma,Finance,VP of Global Sales,2018-12-17,240000.0,19.6,Bachelor's,Austin,3,Active
+EMP-01130,Sophia,Mehta,Finance,Chief Financial Officer,2019-09-03,240000.0,16.5,Bachelor's,Boston,3,Active
+EMP-01146,Mia,Williams,Finance,Chief Financial Officer,2022-08-29,240000.0,21.8,Bachelor's,Dallas,3,Active
+EMP-01233,Rhea,Jones,Finance,Chief Financial Officer,2019-09-10,240000.0,19.2,Bachelor's,New York,2,Active
+EMP-01306,Vikram,Taylor,Finance,Chief Financial Officer,2020-09-13,240000.0,19.0,Bachelor's,Austin,3,Active
+EMP-01350,Priya,Kumar,Finance,Chief Financial Officer,2019-11-05,240000.0,19.9,Bachelor's,Seattle,4,Active
+EMP-01494,Kunal,Rao,Finance,Chief Financial Officer,2022-07-01,240000.0,24.8,Master's,San Francisco,3,Active
+EMP-01500,Ananya,Iyer,Finance,Chief Financial Officer,2022-09-16,240000.0,24.8,Bachelor's,Dallas,4,Active
+EMP-01551,Vikram,Williams,Finance,Chief Financial Officer,2019-02-02,240000.0,19.3,Bachelor's,New York,3,Active
+EMP-01558,Priya,Anderson,Finance,Chief Financial Officer,2024-01-03,240000.0,18.6,Master's,Dallas,3,Active
+EMP-01591,Sarah,Joshi,Finance,Chief Financial Officer,2019-02-04,240000.0,16.0,Bachelor's,Dallas,5,Active
+EMP-01627,Ananya,Thomas,Finance,Chief Financial Officer,2024-05-19,240000.0,19.3,High School,Dallas,4,Active
+EMP-01900,Jessica,Thomas,Finance,Chief Financial Officer,2020-05-06,240000.0,16.3,Bachelor's,New York,3,Terminated
+EMP-01983,Priya,Iyer,Finance,Chief Financial Officer,2025-12-10,240000.0,21.0,Bachelor's,San Francisco,3,Terminated
+EMP-01865,Arjun,Nair,Finance,Chief Financial Officer,2020-04-08,232763.88,20.0,Bachelor's,Chicago,5,Active
+EMP-01754,Olivia,Rao,Finance,Chief Financial Officer,2023-11-24,231369.2,15.4,High School,Atlanta,3,Active
+EMP-01452,Michael,Williams,Finance,Chief Financial Officer,2023-10-09,231158.46,16.9,Master's,San Francisco,3,Active
+EMP-01697,Ananya,Bhatia,Finance,Chief Financial Officer,2021-02-23,227224.52,14.9,High School,Chicago,5,Active
+EMP-01942,Mia,Mehta,Finance,Chief Financial Officer,2021-08-25,220518.71,20.6,Bachelor's,San Francisco,4,Active
+EMP-01614,Emily,Nair,Finance,Controller,2019-03-06,218400.85,15.6,Bachelor's,San Francisco,3,Active
+EMP-01782,Daniel,Lee,Finance,Chief Financial Officer,2019-01-02,214880.94,16.5,Bachelor's,Dallas,3,Active
+EMP-01871,Ethan,Nair,Finance,Chief Financial Officer,2023-04-05,214153.43,23.3,High School,Seattle,3,Active
+EMP-01739,Vikram,Johnson,Finance,Controller,2022-06-07,208940.3,11.8,Master's,Atlanta,5,Active
+EMP-01478,Emma,Bhatia,Finance,Controller,2018-10-26,206295.43,16.6,Bachelor's,New York,4,Active
+EMP-01705,Emma,Anderson,Finance,Controller,2018-07-10,205969.97,16.3,Master's,New York,4,Active
+EMP-01074,Isabella,Jackson,Finance,Controller,2023-09-25,195452.85,14.4,Master's,Dallas,5,Active
+EMP-01589,William,Taylor,Finance,Controller,2024-07-16,190799.58,14.9,High School,Austin,3,Active
+EMP-01443,Mia,Thomas,Finance,Controller,2022-12-24,189938.1,12.3,Master's,Dallas,3,Active
+EMP-01198,Robert,Williams,Finance,Controller,2022-10-29,179575.43,13.0,Bachelor's,San Francisco,3,Active
+EMP-01946,Amit,Chopra,Finance,Controller,2022-05-17,176758.6,13.3,Master's,Dallas,2,Active
+EMP-01756,Isabella,Mehta,Finance,Chief Financial Officer,2025-09-24,176421.16,19.1,Bachelor's,New York,2,Active
+EMP-01088,Priya,Iyer,Finance,Controller,2024-07-20,175575.11,12.1,Bachelor's,New York,5,Active
+EMP-01338,Pooja,Martin,Finance,Finance Manager,2019-04-07,172402.57,7.2,High School,Seattle,2,Active
+EMP-01239,Daniel,Brown,Finance,Controller,2025-12-13,172395.58,10.0,Bachelor's,San Francisco,3,Terminated
+EMP-01510,Vikram,Mishra,Finance,Finance Manager,2018-07-20,171071.4,8.4,Master's,Boston,2,Active
+EMP-01992,Sneha,Smith,Finance,Controller,2023-08-01,170500.79,9.2,Bachelor's,Chicago,4,Active
+EMP-01646,Rohan,Jackson,Finance,Controller,2023-08-28,168145.26,14.3,Bachelor's,Chicago,3,Active
+EMP-01017,Sophia,Taylor,Finance,Finance Manager,2019-07-21,168048.69,7.3,Bachelor's,Dallas,3,Active
+EMP-01773,Emma,Jackson,Finance,Controller,2018-04-05,166385.78,10.3,Master's,Chicago,3,Active
+EMP-01366,William,Brown,Finance,Finance Manager,2024-08-20,162768.17,6.4,Master's,Chicago,4,Active
+EMP-01076,Vikram,Mishra,Finance,Finance Manager,2020-03-26,161378.75,7.3,Master's,Chicago,2,Active
+EMP-01695,Kavita,Moore,Finance,Finance Manager,2019-07-05,159881.66,11.0,Bachelor's,Seattle,5,Active
+EMP-01427,Rohan,Chopra,Finance,Finance Manager,2023-02-09,156936.06,7.9,Bachelor's,Austin,3,Active
+EMP-01165,Sneha,Jackson,Finance,Finance Manager,2021-05-10,144635.58,11.9,Bachelor's,Atlanta,3,Active
+EMP-01953,Rhea,Anderson,Finance,Finance Manager,2019-09-24,119310.14,11.0,Master's,Boston,3,Active
+EMP-01289,William,Gupta,Finance,Senior Financial Analyst,2025-03-16,110627.14,7.9,Bachelor's,San Francisco,5,Active
+EMP-01509,Sarah,Sihag,Finance,Senior Financial Analyst,2021-09-04,108951.35,7.3,PhD,Chicago,2,Active
+EMP-01329,Ethan,Iyer,Finance,Senior Financial Analyst,2021-01-15,108772.68,7.3,Bachelor's,Boston,1,Active
+EMP-01257,Rohan,Williams,Finance,Senior Financial Analyst,2018-07-15,108217.0,5.2,Bachelor's,Austin,3,Active
+EMP-01910,Ethan,Sihag,Finance,Senior Financial Analyst,2025-01-13,107925.28,5.9,Master's,Dallas,4,Active
+EMP-01848,Alexander,Sihag,Finance,Senior Financial Analyst,2022-03-12,107720.48,4.8,Bachelor's,Chicago,3,Active
+EMP-02012,Rohan,Johnson,Finance,Senior Financial Analyst,2019-11-20,106971.45,7.0,PhD,Seattle,3,Active
+EMP-01471,William,Jackson,Finance,Senior Financial Analyst,2019-02-16,105347.07,4.3,Bachelor's,Chicago,3,Active
+EMP-01260,Siddharth,Thomas,Finance,Senior Financial Analyst,2018-12-17,104757.33,6.7,Bachelor's,Seattle,5,Active
+EMP-01190,Emily,Chopra,Finance,Senior Financial Analyst,2019-12-16,104291.43,6.2,Master's,San Francisco,2,Active
+EMP-01225,Kavita,Miller,Finance,Senior Financial Analyst,2025-02-06,99774.42,4.3,Master's,San Francisco,3,Active
+EMP-01674,Mia,Sihag,Finance,Finance Manager,2020-02-28,99080.87,11.4,Master's,Seattle,3,Active
+EMP-01982,Michael,Smith,Finance,Senior Financial Analyst,2024-12-12,98767.74,4.1,Master's,San Francisco,3,Active
+EMP-01462,Rhea,Nair,Finance,Finance Manager,2021-01-27,96820.77,7.0,Master's,San Francisco,3,Active
+EMP-01894,Arjun,Patel,Finance,Senior Financial Analyst,2025-04-29,96150.46,4.6,Bachelor's,Seattle,2,Active
+EMP-01172,Pooja,Singh,Finance,Finance Manager,2022-08-29,96002.45,8.0,Bachelor's,Chicago,4,Active
+EMP-01185,Siddharth,Wilson,Finance,Financial Analyst,2022-02-13,91770.27,3.9,Bachelor's,Seattle,3,Active
+EMP-01688,William,Chopra,Finance,Senior Financial Analyst,2024-12-01,91466.61,4.7,Bachelor's,Boston,3,Active
+EMP-01351,Alexander,Mehta,Finance,Senior Financial Analyst,2023-06-26,90837.97,6.9,Bachelor's,San Francisco,5,On Leave
+EMP-01560,Rohan,Jackson,Finance,Senior Financial Analyst,2019-11-16,89706.82,7.8,Bachelor's,Austin,5,Active
+EMP-01550,Olivia,Clark,Finance,Senior Financial Analyst,2018-01-16,86212.07,4.2,PhD,Atlanta,3,Active
+EMP-01503,Pooja,Taylor,Finance,Financial Analyst,2018-09-13,80791.76,2.8,Bachelor's,Atlanta,4,Active
+EMP-01629,Ethan,Clark,Finance,Financial Analyst,2022-12-11,79171.31,3.7,Bachelor's,New York,2,Active
+EMP-01554,Vikram,Anderson,Finance,Senior Financial Analyst,2022-04-12,78098.46,5.5,Bachelor's,Seattle,4,Active
+EMP-01802,Sophia,Jones,Finance,Financial Analyst,2021-02-04,77804.14,1.5,Bachelor's,San Francisco,3,On Leave
+EMP-01183,Amit,Thomas,Finance,Financial Analyst,2024-11-26,77375.67,3.5,High School,Atlanta,3,Active
+EMP-01395,Ananya,Sihag,Finance,Senior Financial Analyst,2025-10-06,75178.47,4.8,Master's,Dallas,3,Active
+EMP-01245,Neha,Jackson,Finance,Financial Analyst,2025-08-02,72892.63,2.2,Master's,Austin,3,Active
+EMP-01119,Pooja,Clark,Finance,Financial Analyst,2024-06-09,71766.21,3.6,Bachelor's,Boston,2,Active
+EMP-01220,Sneha,Taylor,Finance,Financial Analyst,2023-02-27,70039.56,2.3,Bachelor's,San Francisco,4,Active
+EMP-01895,Rahul,Chopra,Finance,Financial Analyst,2024-10-07,69200.59,3.0,Bachelor's,Boston,3,Active
+EMP-01212,David,Singh,Finance,Financial Analyst,2024-12-05,68747.35,1.5,Bachelor's,New York,2,Active
+EMP-01543,Daniel,Anderson,Finance,Financial Analyst,2024-06-25,67691.09,3.5,Bachelor's,Austin,3,Active
+EMP-01375,Aarav,Iyer,Finance,Senior Financial Analyst,2019-04-26,64970.76,7.8,Master's,Dallas,4,Active
+EMP-01515,Alexander,Nair,Finance,Financial Analyst,2021-09-20,64709.56,3.7,PhD,San Francisco,5,Active
+EMP-01405,David,Wilson,Finance,Financial Analyst,2021-06-16,64303.38,1.3,Master's,Dallas,3,Active
+EMP-01407,Alexander,Thomas,Finance,Financial Analyst,2021-12-20,61327.15,1.1,Bachelor's,San Francisco,3,Active
+EMP-01570,Emily,Clark,Finance,Financial Analyst,2020-07-22,61002.07,3.9,Bachelor's,Chicago,2,Active
+EMP-01740,Rhea,Sharma,Finance,Financial Analyst,2024-03-01,60051.83,3.8,Bachelor's,Boston,5,Active
+EMP-02002,Mia,Anderson,Finance,Financial Analyst,2025-03-20,60040.58,3.4,High School,Boston,4,Active
+EMP-01536,Pooja,Bhatia,Finance,Financial Analyst,2024-06-04,56176.5,3.8,Bachelor's,Atlanta,3,Active
+EMP-01202,Sneha,Singh,Finance,Financial Analyst,2019-01-31,55266.04,1.3,Bachelor's,Seattle,3,Active
+EMP-01253,Siddharth,Anderson,Finance,Financial Analyst,2018-04-26,50136.68,2.1,Bachelor's,Seattle,5,Active
+EMP-01334,Michael,Patel,Finance,Financial Analyst,2020-08-09,47636.26,3.0,Bachelor's,New York,3,Active
+EMP-01430,Aditi,Miller,Finance,Financial Analyst,2019-11-05,46372.46,3.0,Bachelor's,Austin,3,Active
+EMP-01203,Pooja,Patel,Healthcare Support,Wellness Program Manager,2024-04-19,143976.12,9.8,Bachelor's,Seattle,5,Active
+EMP-01291,Pooja,Moore,Healthcare Support,Wellness Program Manager,2018-08-15,128166.15,9.6,Master's,San Francisco,3,Active
+EMP-01010,Emily,Martin,Healthcare Support,Wellness Program Manager,2019-10-29,125847.89,9.2,Master's,Seattle,5,Active
+EMP-01221,David,Moore,Healthcare Support,Wellness Program Manager,2025-03-07,123525.75,7.0,Master's,Atlanta,2,On Leave
+EMP-01877,David,Taylor,Healthcare Support,Wellness Program Manager,2024-05-31,122896.15,9.7,Bachelor's,New York,4,Active
+EMP-01469,Robert,Nair,Healthcare Support,Wellness Program Manager,2019-08-09,110255.35,10.0,PhD,San Francisco,3,Active
+EMP-01653,Pooja,Bhatia,Healthcare Support,Wellness Program Manager,2025-02-21,107879.32,7.7,Master's,Seattle,3,Active
+EMP-01834,Olivia,Iyer,Healthcare Support,Wellness Program Manager,2021-08-22,105394.4,5.4,Bachelor's,Dallas,3,Active
+EMP-01971,Amit,Chopra,Healthcare Support,Ergonomic Specialist,2022-08-19,97870.48,6.0,High School,Atlanta,3,On Leave
+EMP-01071,Olivia,Williams,Healthcare Support,Wellness Program Manager,2022-09-19,97269.94,5.6,Bachelor's,Atlanta,4,Active
+EMP-01497,Isabella,Wilson,Healthcare Support,Wellness Program Manager,2020-03-11,97044.58,9.9,Bachelor's,Austin,4,Active
+EMP-01079,Olivia,Mishra,Healthcare Support,Occupational Health Nurse,2018-01-23,95403.18,4.6,Bachelor's,San Francisco,3,Active
+EMP-01339,Neha,Martin,Healthcare Support,Wellness Program Manager,2020-02-02,94105.1,6.3,Bachelor's,New York,3,Active
+EMP-01939,Siddharth,Mishra,Healthcare Support,Wellness Program Manager,2023-05-30,92061.78,5.8,Master's,Atlanta,3,Active
+EMP-01526,Kavita,Anderson,Healthcare Support,Ergonomic Specialist,2019-12-13,88142.03,6.7,PhD,Chicago,4,Terminated
+EMP-01128,Michael,Sihag,Healthcare Support,Occupational Health Nurse,2021-03-04,80606.42,3.2,Master's,Dallas,4,Active
+EMP-01927,Siddharth,Joshi,Healthcare Support,Occupational Health Nurse,2021-10-19,80387.26,3.2,Bachelor's,Dallas,4,Active
+EMP-01916,Alexander,Brown,Healthcare Support,Occupational Health Nurse,2019-12-18,79501.09,4.1,Bachelor's,San Francisco,4,Active
+EMP-01232,Vikram,Anderson,Healthcare Support,Ergonomic Specialist,2018-06-18,79016.57,5.3,Bachelor's,Dallas,4,Active
+EMP-01776,Aditi,Taylor,Healthcare Support,Wellness Program Manager,2018-12-07,78950.14,8.8,High School,San Francisco,4,Active
+EMP-01401,Olivia,Jones,Healthcare Support,Occupational Health Nurse,2023-01-20,78750.56,4.5,Master's,Dallas,3,Active
+EMP-01678,Aditi,Martin,Healthcare Support,Wellness Program Manager,2018-12-25,78559.9,6.7,Bachelor's,San Francisco,3,Active
+EMP-01204,Rohan,Thomas,Healthcare Support,Ergonomic Specialist,2022-09-29,76397.13,6.5,Bachelor's,New York,3,Active
+EMP-02009,Mia,Rao,Healthcare Support,Occupational Health Nurse,2022-10-12,75763.15,5.2,Bachelor's,Seattle,4,Active
+EMP-01063,Sarah,Rao,Healthcare Support,Occupational Health Nurse,2020-03-02,75552.96,2.1,Bachelor's,Atlanta,3,Active
+EMP-01529,Rahul,Singh,Healthcare Support,Occupational Health Nurse,2020-06-15,73486.81,2.9,PhD,New York,4,Active
+EMP-01932,Ananya,Martin,Healthcare Support,Ergonomic Specialist,2025-12-19,73100.24,5.7,Bachelor's,Dallas,3,Active
+EMP-02011,David,Iyer,Healthcare Support,Occupational Health Nurse,2021-10-06,72715.37,4.4,Bachelor's,San Francisco,3,Active
+EMP-01572,Rhea,Jackson,Healthcare Support,Occupational Health Nurse,2022-07-26,71685.68,5.7,Bachelor's,Dallas,3,Active
+EMP-01377,Michael,Anderson,Healthcare Support,Ergonomic Specialist,2022-01-11,70439.87,5.1,Bachelor's,Boston,4,Active
+EMP-01830,Aditi,Nair,Healthcare Support,Ergonomic Specialist,2020-06-27,69319.86,3.0,High School,Austin,2,Active
+EMP-01667,Mia,Davis,Healthcare Support,Occupational Health Nurse,2021-07-25,60157.87,5.1,Master's,Austin,3,Active
+EMP-01555,Kunal,Jackson,Healthcare Support,Occupational Health Nurse,2023-03-20,57695.35,3.1,Master's,Boston,4,Active
+EMP-01508,Sarah,Martin,Healthcare Support,Ergonomic Specialist,2019-01-06,57011.23,6.4,Bachelor's,Chicago,3,Active
+EMP-01052,Emily,Williams,Human Resources,Chief People Officer,2021-11-05,240000.0,14.1,Master's,Austin,4,Active
+EMP-01557,Vikram,Davis,Human Resources,Chief People Officer,2024-08-12,240000.0,16.1,Bachelor's,Austin,5,Active
+EMP-01592,Pooja,Smith,Human Resources,Chief People Officer,2020-01-20,240000.0,19.6,Master's,Seattle,5,Active
+EMP-01823,Rhea,Kumar,Human Resources,Chief People Officer,2024-05-23,240000.0,18.6,Bachelor's,Chicago,3,On Leave
+EMP-02020,Ananya,Wilson,Human Resources,Chief People Officer,2023-03-17,228980.32,17.1,Bachelor's,Austin,4,Active
+EMP-01814,Rhea,Clark,Human Resources,Chief People Officer,2021-03-05,214131.41,13.5,Bachelor's,Seattle,3,Active
+EMP-01692,Ananya,Williams,Human Resources,Chief People Officer,2020-03-03,207911.69,12.7,Bachelor's,Seattle,1,Active
+EMP-01994,Olivia,Sharma,Human Resources,Chief People Officer,2023-07-03,204961.44,19.1,Bachelor's,Dallas,2,Active
+EMP-01315,Jessica,Clark,Human Resources,Chief People Officer,2018-03-10,197800.55,15.0,Bachelor's,Seattle,2,Active
+EMP-01388,Aarav,Verma,Human Resources,Chief People Officer,2024-01-04,196347.53,19.2,Master's,Boston,3,Active
+EMP-01562,Rhea,Chopra,Human Resources,Chief People Officer,2018-10-02,196307.47,14.6,High School,San Francisco,4,Terminated
+EMP-01728,James,Moore,Human Resources,Chief People Officer,2021-02-02,195611.98,15.7,Bachelor's,Atlanta,3,Active
+EMP-01003,Kavita,Verma,Human Resources,Chief People Officer,2025-04-15,193935.41,14.0,Bachelor's,Atlanta,3,Active
+EMP-01290,Alexander,Martin,Human Resources,Chief People Officer,2024-03-08,186477.61,15.4,Bachelor's,Chicago,1,Active
+EMP-01370,Isabella,Patel,Human Resources,Chief People Officer,2022-09-03,183832.68,16.1,Bachelor's,Chicago,3,Active
+EMP-01880,Rhea,Williams,Human Resources,Talent Acquisition Manager,2021-06-01,159637.29,8.4,Bachelor's,Boston,2,Active
+EMP-01553,Sarah,Taylor,Human Resources,Talent Acquisition Manager,2025-05-31,154295.17,8.9,Master's,Boston,2,Active
+EMP-01963,Jessica,Sharma,Human Resources,Talent Acquisition Manager,2023-04-06,148855.81,8.7,Bachelor's,Seattle,3,Active
+EMP-01842,James,Singh,Human Resources,Talent Acquisition Manager,2025-10-29,147602.23,9.0,Master's,Chicago,4,Active
+EMP-01419,Isabella,Iyer,Human Resources,Talent Acquisition Manager,2025-10-08,143308.85,10.8,Bachelor's,San Francisco,4,Active
+EMP-01901,Ananya,Singh,Human Resources,Talent Acquisition Manager,2024-10-13,135731.4,10.3,Bachelor's,Boston,1,Active
+EMP-01766,Ethan,Reddy,Human Resources,Talent Acquisition Manager,2020-11-30,134674.84,10.5,Bachelor's,Seattle,4,Active
+EMP-01072,Kunal,Brown,Human Resources,Talent Acquisition Manager,2018-01-02,132476.77,9.3,Bachelor's,Boston,2,Active
+EMP-01523,Kunal,Verma,Human Resources,HR Business Partner,2018-05-01,131227.1,7.0,Bachelor's,Boston,1,Active
+EMP-01168,Michael,Verma,Human Resources,Talent Acquisition Manager,2024-05-07,121554.11,7.6,Bachelor's,New York,3,Active
+EMP-01552,Arjun,Joshi,Human Resources,HR Business Partner,2023-04-24,119890.73,8.9,Bachelor's,San Francisco,3,Active
+EMP-01664,Robert,Sihag,Human Resources,Talent Acquisition Manager,2020-12-18,117136.68,7.7,Master's,Chicago,2,Active
+EMP-01215,Sophia,Mehta,Human Resources,HR Business Partner,2024-08-26,114381.95,7.4,Master's,Dallas,4,Active
+EMP-01985,Rohan,Bhatia,Human Resources,HR Business Partner,2025-05-29,112668.03,5.5,Bachelor's,San Francisco,5,Active
+EMP-01424,Olivia,Miller,Human Resources,Talent Acquisition Manager,2019-02-08,112192.04,6.6,Bachelor's,Boston,2,Active
+EMP-01620,Kavita,Martin,Human Resources,HR Business Partner,2018-07-25,109275.32,5.3,Master's,San Francisco,4,Active
+EMP-01694,Emma,Jones,Human Resources,Talent Acquisition Manager,2021-07-06,108517.12,7.0,Bachelor's,Austin,4,Active
+EMP-01639,Arjun,Martin,Human Resources,HR Business Partner,2018-08-11,108416.8,5.8,Bachelor's,Austin,2,Active
+EMP-01997,Jessica,Brown,Human Resources,Talent Acquisition Manager,2025-04-04,106217.15,6.3,Bachelor's,San Francisco,3,Active
+EMP-01767,Emma,Smith,Human Resources,HR Business Partner,2019-05-12,104668.27,4.1,Bachelor's,Seattle,4,Active
+EMP-01435,Kunal,Wilson,Human Resources,HR Business Partner,2019-04-12,103722.05,5.0,Bachelor's,Boston,5,Active
+EMP-01671,Aarav,Mehta,Human Resources,HR Business Partner,2025-03-15,102469.85,6.2,Bachelor's,Austin,2,Active
+EMP-01353,Priya,Martin,Human Resources,HR Business Partner,2022-06-10,102106.7,7.6,Master's,Boston,4,Active
+EMP-01489,Mia,Joshi,Human Resources,HR Business Partner,2019-02-26,99952.14,4.8,Bachelor's,San Francisco,2,Active
+EMP-01540,Alexander,Sharma,Human Resources,HR Business Partner,2025-10-10,97456.06,5.0,Bachelor's,San Francisco,5,Active
+EMP-01186,Priya,Taylor,Human Resources,HR Business Partner,2019-05-16,96158.29,4.9,Master's,Dallas,3,Active
+EMP-01645,Isabella,Kumar,Human Resources,HR Business Partner,2022-08-25,94737.28,4.5,Bachelor's,New York,1,Active
+EMP-01085,Emily,Miller,Human Resources,HR Business Partner,2018-11-27,94000.82,8.5,Bachelor's,Chicago,4,Active
+EMP-01192,Aditi,Bhatia,Human Resources,HR Business Partner,2022-09-21,92754.19,4.3,Master's,San Francisco,3,Active
+EMP-01440,Robert,Moore,Human Resources,HR Specialist,2024-01-11,82081.91,3.5,High School,Chicago,3,Active
+EMP-01934,Emma,Taylor,Human Resources,HR Specialist,2025-06-17,72962.25,4.1,Bachelor's,Seattle,4,On Leave
+EMP-01513,Aarav,Patel,Human Resources,HR Specialist,2022-06-29,72351.98,2.4,Bachelor's,Seattle,3,Active
+EMP-01135,Emily,Sihag,Human Resources,HR Specialist,2025-04-22,69647.56,3.4,Bachelor's,Dallas,2,Active
+EMP-01188,Jessica,Mishra,Human Resources,HR Specialist,2020-04-20,67883.79,4.4,Bachelor's,San Francisco,3,Active
+EMP-01492,Rahul,Thomas,Human Resources,HR Specialist,2022-09-01,67538.41,3.0,High School,Seattle,3,Active
+EMP-01923,Aditi,Brown,Human Resources,HR Specialist,2020-02-28,64448.52,3.0,Master's,Boston,1,Active
+EMP-01483,Sarah,Moore,Human Resources,HR Specialist,2018-12-20,64347.11,2.2,High School,Atlanta,3,Active
+EMP-01386,Amit,Sharma,Human Resources,HR Specialist,2022-03-09,64253.82,3.5,Master's,New York,2,Active
+EMP-01061,Siddharth,Johnson,Human Resources,HR Specialist,2019-03-19,62973.63,4.4,Bachelor's,Atlanta,2,Active
+EMP-01657,Michael,Smith,Human Resources,HR Specialist,2025-09-29,61277.65,4.5,Bachelor's,Boston,2,Active
+EMP-01675,Vikram,Reddy,Human Resources,HR Specialist,2024-01-13,60160.76,4.9,Bachelor's,New York,4,Active
+EMP-01254,Ananya,Miller,Human Resources,HR Specialist,2021-03-21,58205.59,2.4,Bachelor's,Dallas,3,Active
+EMP-01890,Pooja,Kumar,Human Resources,HR Assistant,2020-11-02,57895.23,1.9,Bachelor's,New York,3,Active
+EMP-01208,Emily,Verma,Human Resources,HR Specialist,2021-06-19,56477.87,2.8,Bachelor's,Seattle,3,Active
+EMP-01101,Olivia,Kumar,Human Resources,HR Assistant,2025-01-13,56337.4,1.8,PhD,Austin,4,Active
+EMP-01325,Sarah,Williams,Human Resources,HR Specialist,2023-06-26,55571.31,4.1,Bachelor's,Seattle,3,Active
+EMP-01277,Rahul,Nair,Human Resources,HR Assistant,2025-03-27,52998.54,0.7,Bachelor's,Seattle,3,Active
+EMP-02010,Olivia,Jones,Human Resources,HR Assistant,2024-06-17,51800.39,2.9,PhD,Chicago,2,Active
+EMP-01712,William,Miller,Human Resources,HR Assistant,2023-05-16,50810.97,1.4,Bachelor's,Dallas,3,Active
+EMP-01154,Ananya,Jackson,Human Resources,HR Assistant,2023-02-15,50023.72,1.6,High School,New York,3,Active
+EMP-01818,Mia,Smith,Human Resources,HR Assistant,2024-10-17,49170.47,1.1,PhD,San Francisco,1,Terminated
+EMP-01396,Emily,Sihag,Human Resources,HR Assistant,2021-02-22,48983.91,2.1,Bachelor's,New York,4,Active
+EMP-01618,Siddharth,Sharma,Human Resources,HR Assistant,2019-03-29,48660.53,2.0,High School,Dallas,3,Active
+EMP-01636,Alexander,Jackson,Human Resources,HR Assistant,2023-01-06,45803.98,2.6,Bachelor's,Seattle,3,Active
+EMP-01663,Alexander,Bhatia,Human Resources,HR Assistant,2019-12-13,43985.47,0.6,High School,San Francisco,5,Active
+EMP-01243,Sneha,Williams,Human Resources,HR Assistant,2024-01-20,43739.22,1.5,Bachelor's,New York,3,Active
+EMP-01815,William,Jones,Human Resources,HR Assistant,2025-05-22,40299.62,0.3,PhD,San Francisco,2,Active
+EMP-01218,Michael,Jones,Human Resources,HR Assistant,2022-10-30,38998.65,0.0,Bachelor's,Chicago,1,Active
+EMP-01313,Pooja,Miller,Legal,General Counsel,2019-09-03,240000.0,18.2,Master's,Chicago,2,Active
+EMP-01393,Vikram,Taylor,Legal,General Counsel,2023-05-04,240000.0,16.5,Master's,New York,3,Active
+EMP-01763,Aarav,Bhatia,Legal,General Counsel,2025-01-27,240000.0,18.0,Bachelor's,Seattle,4,Active
+EMP-01996,Aarav,Anderson,Legal,General Counsel,2024-01-02,240000.0,13.5,Bachelor's,Seattle,3,Active
+EMP-02000,Ananya,Davis,Legal,General Counsel,2025-02-04,240000.0,13.0,High School,Dallas,2,Active
+EMP-01345,Rohan,Martin,Legal,Senior Legal Counsel,2025-09-11,224586.09,9.3,Master's,Boston,4,Active
+EMP-01251,Alexander,Chopra,Legal,General Counsel,2020-06-28,207489.53,13.1,Master's,Dallas,2,Active
+EMP-01486,Mia,Davis,Legal,Senior Legal Counsel,2019-06-04,203207.39,9.3,Bachelor's,Boston,3,Active
+EMP-01528,Amit,Kumar,Legal,General Counsel,2019-12-21,201544.39,18.5,Bachelor's,Dallas,4,Active
+EMP-01095,Robert,Johnson,Legal,General Counsel,2018-12-02,185793.39,15.0,Master's,Dallas,3,Active
+EMP-01917,Emma,Sihag,Legal,Corporate Counsel,2022-12-23,181025.16,9.5,Bachelor's,New York,3,Active
+EMP-01323,Kunal,Martin,Legal,Senior Legal Counsel,2025-07-31,177665.13,12.4,Bachelor's,Boston,3,Active
+EMP-01816,Rahul,Nair,Legal,Corporate Counsel,2020-04-07,171330.27,9.2,Bachelor's,San Francisco,4,Active
+EMP-01966,Michael,Verma,Legal,Senior Legal Counsel,2019-06-04,170203.01,11.9,Master's,San Francisco,3,Active
+EMP-01525,Neha,Reddy,Legal,Corporate Counsel,2020-12-27,159072.96,7.9,Bachelor's,New York,5,Active
+EMP-01746,Robert,Rao,Legal,Corporate Counsel,2022-08-17,158415.83,8.8,Bachelor's,Seattle,3,Active
+EMP-01249,Rhea,Nair,Legal,Senior Legal Counsel,2023-05-23,158299.02,8.4,Master's,Seattle,3,Active
+EMP-01644,James,Kumar,Legal,Corporate Counsel,2022-05-29,157641.82,4.7,Bachelor's,Austin,4,Active
+EMP-01943,Alexander,Bhatia,Legal,Senior Legal Counsel,2018-10-13,149708.35,15.6,Bachelor's,San Francisco,2,Active
+EMP-01207,Rohan,Johnson,Legal,Corporate Counsel,2024-04-16,142625.22,8.8,Master's,New York,3,Active
+EMP-01472,Rohan,Anderson,Legal,Senior Legal Counsel,2021-07-12,135346.62,15.7,Bachelor's,Chicago,4,Active
+EMP-01175,Isabella,Gupta,Legal,Corporate Counsel,2020-07-13,121954.16,8.5,Bachelor's,Atlanta,1,Active
+EMP-01360,Sophia,Anderson,Legal,Corporate Counsel,2021-11-18,120561.22,5.5,Bachelor's,Chicago,3,Active
+EMP-01330,Pooja,Reddy,Legal,Corporate Counsel,2025-07-06,120290.11,5.5,Master's,Austin,5,Active
+EMP-01432,Olivia,Bhatia,Legal,Corporate Counsel,2022-11-06,100469.48,7.8,Bachelor's,Atlanta,3,Active
+EMP-01274,Daniel,Jackson,Legal,Paralegal,2021-12-15,72809.01,3.2,High School,Atlanta,5,Active
+EMP-01224,Sophia,Taylor,Legal,Paralegal,2021-06-24,65680.12,2.2,PhD,Seattle,4,Active
+EMP-01230,Sarah,Johnson,Legal,Paralegal,2018-10-31,62846.14,2.1,Bachelor's,Boston,4,Active
+EMP-01460,Mia,Miller,Legal,Paralegal,2025-01-08,57811.86,1.1,Bachelor's,Dallas,5,Active
+EMP-01516,Rahul,Martin,Legal,Paralegal,2024-06-08,56370.64,1.5,Bachelor's,Atlanta,5,Active
+EMP-01701,Pooja,Martin,Legal,Paralegal,2023-08-19,49253.44,2.2,High School,New York,3,Active
+EMP-01844,Siddharth,Mishra,Legal,Paralegal,2022-10-28,48680.32,1.8,Bachelor's,Seattle,3,Active
+EMP-01805,Jessica,Patel,Legal,Paralegal,2019-09-23,41260.34,2.1,Bachelor's,San Francisco,2,Active
+EMP-01502,William,Wilson,Marketing,Director of Marketing,2018-12-14,223931.35,15.8,Bachelor's,San Francisco,2,Active
+EMP-01456,Sneha,Singh,Marketing,Director of Marketing,2021-02-13,197319.7,12.1,Bachelor's,Seattle,3,Active
+EMP-01228,Sneha,Bhatia,Marketing,Director of Marketing,2024-04-28,189755.41,11.7,Bachelor's,Dallas,5,Active
+EMP-01312,Amit,Kumar,Marketing,Director of Marketing,2018-07-05,183594.14,12.0,Bachelor's,New York,4,Active
+EMP-01808,James,Sihag,Marketing,Director of Marketing,2024-04-08,181920.71,13.7,Bachelor's,Boston,3,Active
+EMP-01073,Michael,Iyer,Marketing,Director of Marketing,2024-10-20,179428.33,14.3,Master's,Seattle,3,Active
+EMP-01041,Michael,Moore,Marketing,Director of Marketing,2021-04-30,179188.03,9.2,Bachelor's,Austin,3,Active
+EMP-01935,David,Martin,Marketing,Director of Marketing,2023-05-01,178594.76,8.2,Master's,San Francisco,3,Active
+EMP-01299,Neha,Jackson,Marketing,Director of Marketing,2020-04-15,173684.45,11.9,Bachelor's,Seattle,3,Active
+EMP-01067,Sophia,Mehta,Marketing,Director of Marketing,2020-02-18,169278.11,15.2,Bachelor's,Boston,3,Active
+EMP-01376,Siddharth,Iyer,Marketing,Director of Marketing,2024-03-11,168678.28,15.3,Bachelor's,Seattle,4,Active
+EMP-01002,Ananya,Singh,Marketing,Director of Marketing,2019-01-19,167593.65,8.3,Master's,Austin,1,Terminated
+EMP-01780,Isabella,Johnson,Marketing,Director of Marketing,2025-10-28,167255.66,9.1,PhD,Chicago,3,Active
+EMP-01164,James,Sharma,Marketing,Director of Marketing,2025-08-07,166244.29,15.2,Bachelor's,Chicago,1,Active
+EMP-01150,Amit,Jackson,Marketing,Director of Marketing,2024-03-10,165565.97,10.8,Master's,Atlanta,4,Active
+EMP-01660,Priya,Anderson,Marketing,Director of Marketing,2025-09-07,161763.88,11.3,Bachelor's,Seattle,4,Active
+EMP-01878,Ananya,Jackson,Marketing,Director of Marketing,2018-06-23,161049.55,14.6,Bachelor's,Austin,4,Active
+EMP-01271,Emily,Singh,Marketing,Director of Marketing,2024-10-03,159738.7,8.6,Bachelor's,Chicago,4,Active
+EMP-01167,Ananya,Mishra,Marketing,Director of Marketing,2024-06-12,159263.64,12.6,Bachelor's,Boston,4,Active
+EMP-01984,Vikram,Nair,Marketing,Director of Marketing,2025-04-07,153942.97,13.3,Master's,Chicago,5,Active
+EMP-01976,Aarav,Williams,Marketing,Director of Marketing,2021-07-17,151157.32,11.1,High School,New York,3,Active
+EMP-01321,Arjun,Thomas,Marketing,Director of Marketing,2018-09-13,148803.59,15.0,High School,Chicago,4,Active
+EMP-01433,Aditi,Kumar,Marketing,Director of Marketing,2022-05-12,146396.02,12.7,Bachelor's,New York,1,Active
+EMP-01211,Robert,Thomas,Marketing,Director of Marketing,2022-02-24,143846.64,10.7,Bachelor's,Boston,3,Active
+EMP-01684,Olivia,Verma,Marketing,Director of Marketing,2020-06-19,141462.44,9.3,Bachelor's,Chicago,3,Active
+EMP-01975,Robert,Anderson,Marketing,Director of Marketing,2023-12-13,141237.25,10.1,Master's,Atlanta,3,Active
+EMP-01889,Sarah,Brown,Marketing,Director of Marketing,2020-01-11,126257.73,10.3,Bachelor's,San Francisco,4,Active
+EMP-01222,Michael,Mehta,Marketing,Director of Marketing,2021-08-23,125164.14,8.2,High School,Chicago,3,Active
+EMP-01174,James,Lee,Marketing,Brand Manager,2021-10-19,124790.66,7.0,Bachelor's,San Francisco,2,Active
+EMP-01171,Ananya,Sihag,Marketing,Brand Manager,2018-05-17,123660.42,7.2,Bachelor's,Seattle,3,On Leave
+EMP-01298,Ethan,Mishra,Marketing,Director of Marketing,2018-10-26,123272.54,10.4,Bachelor's,New York,3,Active
+EMP-01741,Daniel,Davis,Marketing,Brand Manager,2020-03-07,120055.45,4.9,Bachelor's,Dallas,5,Active
+EMP-01336,Mia,Bhatia,Marketing,Brand Manager,2018-02-07,119320.24,7.5,Bachelor's,Boston,2,Active
+EMP-01742,Olivia,Sharma,Marketing,Brand Manager,2023-09-05,116776.1,4.7,Bachelor's,San Francisco,3,Active
+EMP-01624,Vikram,Wilson,Marketing,Brand Manager,2022-06-30,114570.44,4.7,High School,Atlanta,3,Active
+EMP-01414,Jessica,Jackson,Marketing,Brand Manager,2025-04-20,112271.91,5.7,Bachelor's,Chicago,2,Active
+EMP-01760,Emma,Taylor,Marketing,Brand Manager,2024-05-29,111590.35,5.8,Master's,Chicago,3,Active
+EMP-01479,Sneha,Sharma,Marketing,Brand Manager,2018-09-05,109587.55,4.9,Bachelor's,Atlanta,2,Active
+EMP-01630,Sneha,Smith,Marketing,Brand Manager,2025-08-08,108561.07,4.0,Master's,Austin,2,Active
+EMP-01050,Neha,Jackson,Marketing,Brand Manager,2025-05-02,104907.18,6.4,PhD,New York,2,Active
+EMP-01531,Jessica,Bhatia,Marketing,Brand Manager,2019-08-29,103042.34,4.2,Master's,Chicago,3,Active
+EMP-01046,James,Iyer,Marketing,Brand Manager,2022-06-10,100482.06,5.0,Bachelor's,Chicago,5,On Leave
+EMP-01600,Aarav,Jackson,Marketing,Brand Manager,2019-11-22,100391.96,4.8,Bachelor's,Chicago,2,Active
+EMP-01280,Emma,Taylor,Marketing,Brand Manager,2020-10-19,99326.96,6.6,Master's,San Francisco,3,Active
+EMP-01177,Isabella,Wilson,Marketing,Brand Manager,2025-02-28,96302.78,6.3,High School,Seattle,2,Active
+EMP-01898,Vikram,Brown,Marketing,Brand Manager,2022-04-02,95093.11,5.5,Bachelor's,San Francisco,4,Active
+EMP-01960,Ethan,Singh,Marketing,Digital Marketing Specialist,2023-11-27,94311.16,4.2,Bachelor's,Boston,3,Active
+EMP-01358,Vikram,Nair,Marketing,Brand Manager,2024-01-10,93757.82,4.5,Bachelor's,Atlanta,3,Active
+EMP-01369,Ethan,Mishra,Marketing,Digital Marketing Specialist,2025-12-08,93699.86,2.9,Master's,Chicago,2,Active
+EMP-01449,Alexander,Mehta,Marketing,Digital Marketing Specialist,2024-08-05,92922.39,2.6,Bachelor's,Seattle,3,Active
+EMP-01491,Rahul,Lee,Marketing,Brand Manager,2019-09-07,92507.15,5.5,Bachelor's,Chicago,4,Active
+EMP-01567,Rahul,Bhatia,Marketing,Brand Manager,2024-12-07,92339.12,5.6,Bachelor's,Atlanta,3,Active
+EMP-01533,Ananya,Miller,Marketing,Brand Manager,2019-10-08,91104.93,5.3,Master's,Atlanta,4,Active
+EMP-01952,Robert,Moore,Marketing,Digital Marketing Specialist,2023-04-30,88978.77,4.0,PhD,Chicago,4,On Leave
+EMP-01362,Aditi,Mishra,Marketing,Digital Marketing Specialist,2024-08-29,87989.15,2.2,Bachelor's,New York,4,Active
+EMP-01758,James,Bhatia,Marketing,Brand Manager,2023-04-15,87843.93,4.9,Bachelor's,Seattle,3,Active
+EMP-01080,Sophia,Rao,Marketing,Digital Marketing Specialist,2025-10-21,87637.5,4.4,Master's,Dallas,4,Active
+EMP-01340,Jessica,Williams,Marketing,Digital Marketing Specialist,2025-03-01,86786.92,2.5,Bachelor's,Atlanta,2,Active
+EMP-01213,Vikram,Johnson,Marketing,Director of Marketing,2023-06-13,85400.59,13.3,Bachelor's,Dallas,4,Active
+EMP-01042,Priya,Patel,Marketing,Brand Manager,2024-07-20,85242.54,4.2,Master's,Dallas,3,Active
+EMP-01097,Aditi,Mishra,Marketing,Digital Marketing Specialist,2024-12-19,83802.67,4.5,Master's,Chicago,1,Active
+EMP-01270,Robert,Miller,Marketing,Digital Marketing Specialist,2023-07-31,81386.95,3.5,Bachelor's,Seattle,4,Active
+EMP-01718,Kunal,Smith,Marketing,Digital Marketing Specialist,2021-11-04,80517.21,4.2,Bachelor's,Dallas,3,Active
+EMP-01771,Sneha,Singh,Marketing,Digital Marketing Specialist,2021-07-08,80204.93,3.0,Master's,Seattle,3,Active
+EMP-01455,Mia,Chopra,Marketing,Brand Manager,2022-03-17,79266.65,6.5,Bachelor's,Dallas,5,Active
+EMP-01445,Rahul,Johnson,Marketing,Digital Marketing Specialist,2019-11-20,78676.92,3.6,Bachelor's,Dallas,4,Active
+EMP-01216,Sarah,Sihag,Marketing,Digital Marketing Specialist,2024-09-20,78398.53,3.2,Master's,New York,3,Active
+EMP-01860,Daniel,Davis,Marketing,Brand Manager,2023-08-16,77373.66,4.9,Master's,Boston,5,Active
+EMP-01292,Amit,Brown,Marketing,Digital Marketing Specialist,2025-12-15,76723.69,2.5,Bachelor's,Austin,4,Active
+EMP-01607,Jessica,Moore,Marketing,Digital Marketing Specialist,2023-07-01,75323.0,3.0,Master's,Seattle,3,Active
+EMP-01219,Pooja,Anderson,Marketing,Digital Marketing Specialist,2025-06-29,74571.06,3.5,Bachelor's,Seattle,3,Active
+EMP-01410,Emily,Clark,Marketing,Digital Marketing Specialist,2022-11-16,73450.99,2.2,High School,Boston,2,Active
+EMP-01238,Michael,Smith,Marketing,Digital Marketing Specialist,2024-07-14,73120.72,3.0,Bachelor's,Chicago,3,Active
+EMP-01669,Vikram,Davis,Marketing,Digital Marketing Specialist,2025-06-10,72286.55,4.7,Bachelor's,Seattle,4,Active
+EMP-01843,Pooja,Lee,Marketing,Digital Marketing Specialist,2025-04-25,71547.93,3.5,Bachelor's,Austin,3,Active
+EMP-01083,Alexander,Smith,Marketing,Digital Marketing Specialist,2021-02-09,71333.66,4.5,Master's,Dallas,4,Active
+EMP-01324,Ethan,Kumar,Marketing,Digital Marketing Specialist,2021-05-07,68519.76,2.8,High School,Austin,3,Terminated
+EMP-01256,James,Iyer,Marketing,Digital Marketing Specialist,2024-10-29,68179.55,3.6,Bachelor's,Atlanta,4,Active
+EMP-02014,Ananya,Anderson,Marketing,Digital Marketing Specialist,2023-06-18,67910.6,2.0,Bachelor's,San Francisco,3,Active
+EMP-01214,William,Johnson,Marketing,Digital Marketing Specialist,2019-04-12,66167.54,4.3,Bachelor's,Seattle,3,Active
+EMP-01389,Aditi,Moore,Marketing,Digital Marketing Specialist,2019-01-30,64321.64,2.3,Bachelor's,Chicago,4,Active
+EMP-01787,Olivia,Mishra,Marketing,Digital Marketing Specialist,2025-03-30,60102.01,4.1,Bachelor's,Atlanta,3,Active
+EMP-01734,Sophia,Singh,Marketing,Marketing Coordinator,2022-02-27,59446.2,0.8,Bachelor's,San Francisco,4,Active
+EMP-01775,Neha,Taylor,Marketing,Marketing Coordinator,2023-04-23,58643.03,0.3,Bachelor's,New York,3,Active
+EMP-01790,Pooja,Williams,Marketing,Marketing Coordinator,2024-12-05,58522.52,1.9,Bachelor's,Dallas,2,Active
+EMP-01413,Pooja,Brown,Marketing,Marketing Coordinator,2021-09-22,58105.27,2.8,Master's,Atlanta,3,Active
+EMP-01355,Sneha,Patel,Marketing,Marketing Coordinator,2023-04-18,55700.57,3.0,Master's,New York,2,Active
+EMP-01981,William,Reddy,Marketing,Marketing Coordinator,2021-12-10,55690.56,2.1,Bachelor's,Austin,3,Active
+EMP-01384,Mia,Bhatia,Marketing,Marketing Coordinator,2018-11-01,54849.39,1.6,Bachelor's,New York,2,Active
+EMP-01949,Pooja,Williams,Marketing,Marketing Coordinator,2024-02-27,54100.57,1.1,Master's,New York,5,Active
+EMP-01283,Mia,Kumar,Marketing,Marketing Coordinator,2018-10-31,53479.81,0.4,Master's,Dallas,5,Active
+EMP-01807,Alexander,Kumar,Marketing,Marketing Coordinator,2022-01-07,52987.69,2.1,PhD,Chicago,2,Active
+EMP-01112,Mia,Jackson,Marketing,Marketing Coordinator,2020-06-26,51953.71,0.3,Bachelor's,Atlanta,2,Active
+EMP-01262,Emma,Smith,Marketing,Marketing Coordinator,2018-10-04,51759.22,1.1,Master's,Seattle,2,Active
+EMP-01596,Ethan,Kumar,Marketing,Marketing Coordinator,2022-04-13,50792.51,2.6,Bachelor's,Boston,4,Active
+EMP-01867,David,Gupta,Marketing,Marketing Coordinator,2019-08-20,48412.83,0.6,Bachelor's,New York,3,Active
+EMP-01068,Rahul,Moore,Marketing,Marketing Coordinator,2024-01-15,47620.35,1.6,Bachelor's,Austin,2,Active
+EMP-01727,William,Wilson,Marketing,Marketing Coordinator,2025-04-22,47384.83,0.5,Bachelor's,Boston,3,Active
+EMP-01408,David,Anderson,Marketing,Marketing Coordinator,2022-05-08,46745.04,0.9,Bachelor's,San Francisco,3,Active
+EMP-01031,Kavita,Gupta,Marketing,Marketing Coordinator,2018-10-18,46515.51,2.6,Master's,Austin,3,Active
+EMP-01294,Pooja,Brown,Marketing,Marketing Coordinator,2019-11-22,45794.18,1.5,Bachelor's,Chicago,3,Active
+EMP-01341,Sophia,Jones,Marketing,Marketing Coordinator,2019-01-26,44688.01,1.2,High School,Chicago,2,Terminated
+EMP-01619,Amit,Singh,Marketing,Marketing Coordinator,2019-02-19,44285.18,2.2,High School,Boston,4,Active
+EMP-01919,David,Chopra,Marketing,Marketing Coordinator,2023-10-16,43754.23,2.5,Bachelor's,Chicago,3,Active
+EMP-01745,Isabella,Martin,Marketing,Marketing Coordinator,2020-11-22,42591.32,1.4,Bachelor's,San Francisco,1,Active
+EMP-01613,Amit,Iyer,Marketing,Marketing Coordinator,2025-06-03,34975.25,0.9,Bachelor's,San Francisco,3,Active
+EMP-01736,Priya,Bhatia,Operations,Director of Operations,2020-04-06,200815.49,11.5,Bachelor's,Boston,4,Active
+EMP-01631,Jessica,Reddy,Operations,Director of Operations,2020-10-15,182484.06,13.3,Master's,Dallas,3,Active
+EMP-01021,Rohan,Williams,Operations,Director of Operations,2018-01-14,178774.76,9.3,Master's,Boston,4,Active
+EMP-01178,Ananya,Rao,Operations,Director of Operations,2024-04-18,177406.5,8.2,Bachelor's,Seattle,3,Active
+EMP-01402,Kavita,Davis,Operations,Director of Operations,2025-08-16,169619.36,11.5,Bachelor's,Atlanta,2,Active
+EMP-01759,Emma,Bhatia,Operations,Director of Operations,2022-09-13,163019.61,11.4,Bachelor's,Seattle,3,Active
+EMP-01911,Jessica,Martin,Operations,Director of Operations,2018-08-18,162378.47,15.4,Bachelor's,Boston,3,Active
+EMP-01044,Sneha,Mishra,Operations,Director of Operations,2024-05-22,147677.26,9.0,Bachelor's,Austin,4,Active
+EMP-01999,Kunal,Sihag,Operations,Director of Operations,2021-05-09,142039.56,13.3,Master's,Atlanta,3,Active
+EMP-01034,Daniel,Moore,Operations,Director of Operations,2018-08-10,141711.04,11.7,Bachelor's,San Francisco,3,Active
+EMP-01866,Sarah,Nair,Operations,Director of Operations,2019-08-18,138175.64,16.0,Bachelor's,Chicago,4,Active
+EMP-01840,Vikram,Rao,Operations,Director of Operations,2022-06-04,137047.62,10.3,Master's,Chicago,3,Active
+EMP-01855,Robert,Johnson,Operations,Operations Manager,2018-03-20,136409.42,10.2,Bachelor's,Boston,4,Active
+EMP-01022,Kunal,Reddy,Operations,Operations Manager,2023-09-11,134710.99,10.1,Bachelor's,Austin,4,Active
+EMP-01862,Kavita,Chopra,Operations,Operations Manager,2025-05-14,132710.7,10.4,PhD,Chicago,4,Active
+EMP-01199,Rohan,Iyer,Operations,Director of Operations,2020-07-24,130516.31,11.6,Master's,Atlanta,3,Active
+EMP-01234,Alexander,Reddy,Operations,Operations Manager,2018-12-12,127340.23,10.9,Bachelor's,Chicago,4,Active
+EMP-01568,Rahul,Taylor,Operations,Operations Manager,2018-07-21,126733.52,9.1,High School,Dallas,3,Active
+EMP-01423,Ananya,Mishra,Operations,Operations Manager,2024-11-14,120548.87,6.0,High School,New York,3,Terminated
+EMP-01537,Rahul,Bhatia,Operations,Operations Manager,2024-11-09,118508.32,10.5,Bachelor's,Austin,4,Active
+EMP-01096,Aditi,Patel,Operations,Operations Manager,2018-10-09,115139.62,6.3,Master's,New York,5,Active
+EMP-01047,Sarah,Martin,Operations,Operations Manager,2018-10-25,115093.88,10.6,PhD,New York,5,Active
+EMP-01778,Kavita,Mishra,Operations,Operations Manager,2019-06-02,111868.0,7.7,Bachelor's,Chicago,2,Active
+EMP-01035,Priya,Taylor,Operations,Operations Manager,2019-03-24,109932.08,9.8,Bachelor's,Austin,4,Active
+EMP-01957,Alexander,Anderson,Operations,Operations Manager,2022-10-06,109593.62,6.4,Bachelor's,New York,4,Active
+EMP-01650,Emily,Taylor,Operations,Operations Manager,2023-01-29,109565.7,10.8,Master's,Chicago,3,Active
+EMP-01173,Rhea,Nair,Operations,Operations Manager,2021-01-21,107388.56,8.2,High School,Chicago,3,Active
+EMP-01623,Pooja,Joshi,Operations,Operations Manager,2022-11-28,106368.76,7.1,Bachelor's,Boston,5,Active
+EMP-01789,Emily,Williams,Operations,Operations Manager,2018-10-08,102508.86,7.5,Bachelor's,Chicago,3,Active
+EMP-01542,Alexander,Thomas,Operations,Operations Specialist,2023-07-13,100242.22,5.5,PhD,Atlanta,4,Active
+EMP-01141,Priya,Kumar,Operations,Operations Manager,2023-08-04,99502.94,8.7,Master's,Dallas,3,Active
+EMP-01504,Pooja,Mishra,Operations,Operations Manager,2021-07-14,87980.73,6.6,Bachelor's,Atlanta,3,Active
+EMP-01451,Priya,Davis,Operations,Operations Manager,2019-11-21,84371.07,8.6,Bachelor's,Seattle,3,Active
+EMP-01933,Ethan,Rao,Operations,Operations Specialist,2024-12-01,83813.36,2.6,Master's,Boston,3,Active
+EMP-01662,Kavita,Wilson,Operations,Operations Specialist,2020-03-03,83140.09,5.1,Bachelor's,Boston,5,Active
+EMP-01078,Isabella,Thomas,Operations,Operations Specialist,2022-04-22,82311.43,4.9,Bachelor's,Dallas,3,On Leave
+EMP-01439,Kunal,Wilson,Operations,Operations Specialist,2022-09-10,78920.22,4.0,Bachelor's,Chicago,4,On Leave
+EMP-01969,Alexander,Wilson,Operations,Operations Specialist,2025-11-10,78668.67,3.0,Bachelor's,Austin,3,Active
+EMP-01051,Sarah,Reddy,Operations,Operations Specialist,2019-03-15,78304.47,3.1,Master's,Chicago,3,Active
+EMP-01632,Daniel,Anderson,Operations,Operations Specialist,2024-04-05,75899.97,5.4,Bachelor's,New York,3,Active
+EMP-01979,Isabella,Mishra,Operations,Operations Specialist,2025-08-07,72177.57,4.1,Master's,Chicago,3,Active
+EMP-01863,Vikram,Anderson,Operations,Operations Specialist,2024-06-04,67893.64,3.7,Bachelor's,Chicago,2,Active
+EMP-01643,Ananya,Sihag,Operations,Operations Specialist,2022-08-04,66508.51,4.0,Bachelor's,San Francisco,2,Active
+EMP-01687,Vikram,Brown,Operations,Operations Specialist,2021-11-09,66438.04,5.0,Master's,Austin,3,Active
+EMP-01016,Amit,Smith,Operations,Operations Specialist,2024-04-18,65296.17,3.0,Bachelor's,Boston,2,Active
+EMP-01747,Aarav,Smith,Operations,Operations Specialist,2022-06-23,63640.97,3.1,High School,Seattle,3,Active
+EMP-01733,Neha,Anderson,Operations,Operations Associate,2019-08-19,59912.87,2.4,Bachelor's,Dallas,4,Active
+EMP-01038,Ananya,Patel,Operations,Operations Associate,2020-08-26,59555.09,2.9,Master's,Chicago,3,Active
+EMP-01037,Emily,Martin,Operations,Operations Specialist,2018-11-05,59499.59,5.5,Bachelor's,Dallas,4,Active
+EMP-01587,Rhea,Chopra,Operations,Operations Specialist,2024-09-23,58025.35,5.6,Bachelor's,Atlanta,4,Active
+EMP-01422,Olivia,Thomas,Operations,Operations Associate,2022-01-12,55774.64,2.4,Master's,San Francisco,3,Active
+EMP-01615,Michael,Mehta,Operations,Operations Associate,2024-10-30,52542.15,1.5,Bachelor's,Austin,3,Active
+EMP-01275,Emily,Patel,Operations,Operations Associate,2022-07-22,51984.2,2.0,Master's,Seattle,4,Active
+EMP-01197,David,Chopra,Operations,Operations Associate,2025-01-01,51713.8,0.4,Master's,Seattle,5,Active
+EMP-01191,Aditi,Nair,Operations,Operations Associate,2020-09-01,51106.48,1.1,PhD,Seattle,5,Active
+EMP-01905,Aditi,Martin,Operations,Operations Associate,2020-04-29,49848.58,2.2,Bachelor's,Atlanta,2,On Leave
+EMP-01908,Sarah,Jones,Operations,Operations Associate,2021-09-27,48560.43,0.3,Bachelor's,Seattle,4,Active
+EMP-01143,Mia,Mehta,Operations,Operations Associate,2024-10-29,47808.23,2.9,Bachelor's,Austin,3,Active
+EMP-01210,Sneha,Chopra,Operations,Operations Associate,2023-12-13,47692.88,0.3,PhD,Austin,4,Active
+EMP-01798,Alexander,Mishra,Operations,Operations Associate,2019-01-20,46943.72,0.6,Master's,Austin,3,Active
+EMP-01054,Sophia,Johnson,Operations,Operations Associate,2019-06-20,46051.14,0.0,Bachelor's,Boston,3,Active
+EMP-01392,Kavita,Brown,Operations,Operations Associate,2025-04-15,44221.45,2.0,Master's,New York,3,Active
+EMP-01307,Daniel,Patel,Operations,Operations Associate,2024-09-13,43702.64,0.8,Bachelor's,Dallas,5,On Leave
+EMP-01698,Rhea,Smith,Operations,Operations Associate,2018-03-18,41527.15,2.2,Bachelor's,New York,3,Active
+EMP-01637,Rohan,Clark,Operations,Operations Associate,2022-08-16,36585.95,0.3,Bachelor's,New York,2,Active
+EMP-01361,Emily,Kumar,Operations,Operations Associate,2025-05-28,34288.06,0.1,Bachelor's,Atlanta,3,Active
+EMP-01157,David,Clark,Sales,VP of Global Sales,2018-10-08,240000.0,12.3,Bachelor's,Austin,3,Active
+EMP-01264,Rahul,Davis,Sales,VP of Global Sales,2025-03-17,240000.0,14.7,Master's,Chicago,3,Active
+EMP-01556,Kavita,Johnson,Sales,VP of Global Sales,2025-10-23,240000.0,12.5,Bachelor's,San Francisco,3,On Leave
+EMP-01563,Robert,Taylor,Sales,VP of Global Sales,2021-02-05,240000.0,14.6,Master's,Dallas,3,Terminated
+EMP-01649,Robert,Jones,Sales,VP of Global Sales,2022-09-11,240000.0,19.1,Bachelor's,Austin,3,Active
+EMP-01737,Rhea,Sihag,Sales,VP of Global Sales,2025-10-31,240000.0,16.1,Bachelor's,Austin,1,Active
+EMP-01892,Siddharth,Iyer,Sales,VP of Global Sales,2023-02-02,240000.0,17.3,Master's,Atlanta,3,Active
+EMP-01958,Mia,Mishra,Sales,VP of Global Sales,2024-02-16,240000.0,14.2,Bachelor's,Seattle,5,Active
+EMP-01970,Mia,Bhatia,Sales,VP of Global Sales,2021-11-05,240000.0,18.9,Bachelor's,San Francisco,2,Active
+EMP-01584,Sarah,Taylor,Sales,VP of Global Sales,2023-09-27,239781.72,12.8,Bachelor's,Seattle,3,On Leave
+EMP-01036,Rhea,Kumar,Sales,VP of Global Sales,2022-09-25,239763.65,15.6,Bachelor's,Chicago,2,Active
+EMP-01824,William,Reddy,Sales,VP of Global Sales,2023-02-22,239030.61,14.9,Bachelor's,Atlanta,3,Active
+EMP-01648,Ethan,Bhatia,Sales,VP of Global Sales,2019-06-10,238012.5,13.4,Bachelor's,San Francisco,4,Active
+EMP-01102,Ananya,Brown,Sales,VP of Global Sales,2024-05-07,237493.75,18.4,Bachelor's,New York,5,Active
+EMP-01446,Mia,Mehta,Sales,VP of Global Sales,2024-02-03,237317.89,12.9,Bachelor's,Seattle,1,Active
+EMP-01864,Sophia,Brown,Sales,VP of Global Sales,2024-01-30,234806.74,14.6,Master's,Chicago,3,Active
+EMP-01415,Sarah,Jones,Sales,VP of Global Sales,2020-04-02,234504.85,19.6,Bachelor's,Dallas,5,Active
+EMP-01956,Isabella,Moore,Sales,VP of Global Sales,2023-09-18,234326.32,13.4,Bachelor's,Atlanta,3,Active
+EMP-01295,Neha,Miller,Sales,VP of Global Sales,2018-04-27,232870.88,12.3,Master's,San Francisco,3,Active
+EMP-01092,Isabella,Nair,Sales,VP of Global Sales,2022-06-02,225970.52,16.3,Bachelor's,New York,3,Active
+EMP-01136,Emily,Bhatia,Sales,VP of Global Sales,2023-07-08,225581.82,15.5,Master's,San Francisco,2,Active
+EMP-01055,Neha,Jackson,Sales,VP of Global Sales,2024-04-16,225490.92,17.6,Bachelor's,New York,3,Active
+EMP-01070,Rohan,Brown,Sales,VP of Global Sales,2022-07-31,224882.84,14.5,Bachelor's,Seattle,5,Active
+EMP-01482,David,Taylor,Sales,VP of Global Sales,2025-04-15,221736.94,17.1,Bachelor's,San Francisco,2,Active
+EMP-01959,Rahul,Sihag,Sales,VP of Global Sales,2022-02-18,220436.41,15.9,Bachelor's,San Francisco,5,Active
+EMP-01522,Mia,Davis,Sales,VP of Global Sales,2022-05-10,219125.36,16.0,Master's,Boston,2,Active
+EMP-01810,Isabella,Johnson,Sales,VP of Global Sales,2024-03-21,218978.89,19.3,Bachelor's,Chicago,4,Active
+EMP-01852,Arjun,Smith,Sales,VP of Global Sales,2019-08-02,216783.36,15.9,PhD,New York,2,Active
+EMP-01574,Olivia,Nair,Sales,VP of Global Sales,2018-04-29,214356.57,19.0,PhD,Chicago,2,Active
+EMP-01786,Kavita,Sharma,Sales,VP of Global Sales,2022-08-14,212986.35,15.0,Bachelor's,Atlanta,3,Active
+EMP-01444,Neha,Singh,Sales,VP of Global Sales,2020-06-22,211910.75,12.2,High School,Boston,3,Active
+EMP-01122,Amit,Chopra,Sales,VP of Global Sales,2018-12-15,210648.8,19.6,Master's,Austin,4,Active
+EMP-01962,Ethan,Gupta,Sales,VP of Global Sales,2021-07-03,209822.98,18.4,Bachelor's,New York,1,Active
+EMP-01004,Kavita,Jackson,Sales,VP of Global Sales,2018-01-27,204804.91,14.2,Bachelor's,Chicago,3,Active
+EMP-01886,Vikram,Anderson,Sales,VP of Global Sales,2019-10-17,203530.06,16.9,PhD,Atlanta,3,Active
+EMP-01633,Aarav,Joshi,Sales,VP of Global Sales,2023-07-24,199205.08,18.8,Bachelor's,Chicago,3,Active
+EMP-01027,Neha,Smith,Sales,VP of Global Sales,2022-09-30,197024.04,19.0,High School,Austin,3,Active
+EMP-01450,Sophia,Joshi,Sales,VP of Global Sales,2020-04-26,196215.8,13.1,Master's,Austin,4,Active
+EMP-01162,Kunal,Singh,Sales,VP of Global Sales,2024-12-13,195986.87,19.0,Bachelor's,Austin,3,Active
+EMP-01989,Alexander,Gupta,Sales,Sales Manager,2020-04-01,191895.67,13.8,Bachelor's,Atlanta,4,Active
+EMP-01304,Neha,Jones,Sales,VP of Global Sales,2020-02-17,190035.96,17.8,Master's,Chicago,3,Active
+EMP-01106,Ethan,Martin,Sales,Controller,2024-08-23,187232.2,15.6,Bachelor's,Boston,4,Active
+EMP-01770,Neha,Miller,Sales,Sales Manager,2024-05-30,187125.73,11.1,Bachelor's,Atlanta,4,Active
+EMP-01847,Neha,Davis,Sales,VP of Global Sales,2022-12-17,186571.98,18.6,Master's,Chicago,1,Active
+EMP-01086,Amit,Rao,Sales,Sales Manager,2025-12-03,180802.45,11.6,Master's,Austin,2,Active
+EMP-01416,David,Bhatia,Sales,Sales Manager,2021-04-08,178873.15,13.7,High School,Dallas,4,Active
+EMP-01104,Aarav,Thomas,Sales,Sales Manager,2022-01-23,176150.16,6.8,Master's,Dallas,3,Active
+EMP-01822,Sneha,Iyer,Sales,VP of Global Sales,2020-08-04,174557.41,12.8,Bachelor's,Atlanta,4,Active
+EMP-01354,Aarav,Iyer,Sales,VP of Global Sales,2022-10-02,172921.92,12.6,Bachelor's,Seattle,3,Active
+EMP-01120,Ethan,Lee,Sales,Sales Manager,2018-07-30,166969.71,8.7,Bachelor's,Boston,3,Active
+EMP-01524,Priya,Lee,Sales,VP of Global Sales,2024-07-20,164985.81,14.9,Bachelor's,Austin,1,Active
+EMP-01033,Siddharth,Lee,Sales,Sales Manager,2019-02-02,157779.91,7.5,Bachelor's,Atlanta,3,Active
+EMP-01856,Robert,Rao,Sales,Sales Manager,2025-12-16,156796.75,10.1,Bachelor's,San Francisco,3,Active
+EMP-01426,Daniel,Verma,Sales,Sales Manager,2022-08-31,156362.47,6.8,Bachelor's,San Francisco,3,Active
+EMP-01723,Kavita,Lee,Sales,Sales Manager,2025-10-24,154876.77,8.8,Bachelor's,San Francisco,5,Active
+EMP-01628,Kunal,Anderson,Sales,Senior Account Executive,2025-09-04,154562.44,8.1,High School,Chicago,4,Active
+EMP-01868,David,Thomas,Sales,Sales Manager,2025-02-21,154292.45,8.4,Bachelor's,Boston,3,Active
+EMP-01425,Kavita,Rao,Sales,Sales Manager,2023-03-12,152033.42,9.0,Master's,Chicago,4,Active
+EMP-01437,Daniel,Davis,Sales,Sales Manager,2025-07-22,149211.72,10.9,Master's,Boston,5,Active
+EMP-01428,Ethan,Davis,Sales,Sales Manager,2025-10-24,147300.21,6.8,Master's,Dallas,3,Active
+EMP-01320,Rhea,Verma,Sales,Sales Manager,2019-09-13,146487.75,8.5,Bachelor's,Atlanta,3,Active
+EMP-01053,James,Clark,Sales,Senior Account Executive,2018-07-28,144972.41,9.5,Bachelor's,San Francisco,4,Active
+EMP-01409,Siddharth,Joshi,Sales,Sales Manager,2021-01-06,144154.91,7.4,Bachelor's,Boston,3,Active
+EMP-01374,Rhea,Iyer,Sales,Sales Manager,2021-09-25,139571.21,7.7,Bachelor's,Boston,2,Active
+EMP-01579,James,Singh,Sales,Senior Account Executive,2018-07-23,138154.49,5.1,Bachelor's,Chicago,1,Terminated
+EMP-01764,Mia,Brown,Sales,Senior Account Executive,2024-05-14,136117.8,7.8,Bachelor's,New York,3,Active
+EMP-01305,Mia,Martin,Sales,Sales Manager,2023-07-31,131604.77,13.0,Bachelor's,New York,2,Active
+EMP-01094,James,Anderson,Sales,Senior Account Executive,2021-08-31,130553.56,6.1,Bachelor's,Seattle,3,Active
+EMP-01520,Priya,Singh,Sales,Senior Account Executive,2022-09-14,129694.12,6.9,Master's,Austin,4,Active
+EMP-01530,Ethan,Sharma,Sales,Senior Account Executive,2020-04-05,129577.67,9.6,Master's,Chicago,3,Active
+EMP-01303,Priya,Williams,Sales,Sales Manager,2022-09-09,127422.73,12.9,Master's,Austin,5,Active
+EMP-01625,Isabella,Johnson,Sales,Sales Manager,2023-05-13,126986.82,11.5,Bachelor's,Atlanta,3,Active
+EMP-01881,Isabella,Joshi,Sales,Sales Manager,2018-08-12,126195.76,8.4,Master's,Chicago,4,Active
+EMP-01368,David,Thomas,Sales,Sales Manager,2022-03-22,123467.07,7.2,Master's,Chicago,5,On Leave
+EMP-01920,Arjun,Sihag,Sales,Sales Manager,2023-11-10,122004.37,9.1,Master's,San Francisco,3,Active
+EMP-01470,Aarav,Joshi,Sales,Sales Manager,2020-05-22,120042.98,8.8,Bachelor's,Chicago,3,Active
+EMP-01045,Rahul,Singh,Sales,Sales Manager,2024-05-04,119399.08,11.3,Master's,Seattle,3,Active
+EMP-01099,Isabella,Smith,Sales,Senior Account Executive,2024-10-23,118576.6,5.8,Master's,San Francisco,4,Active
+EMP-01363,Alexander,Patel,Sales,Account Executive,2022-07-06,114999.52,5.0,High School,Dallas,3,Active
+EMP-01457,Isabella,Clark,Sales,Senior Account Executive,2019-01-17,114381.69,7.9,High School,Dallas,1,Active
+EMP-01149,Emily,Sharma,Sales,Senior Account Executive,2024-08-01,113828.77,8.6,Master's,Dallas,5,Active
+EMP-01255,Pooja,Lee,Sales,Sales Manager,2018-11-21,113695.05,10.9,Bachelor's,New York,4,Active
+EMP-01724,Sophia,Nair,Sales,Senior Account Executive,2020-08-10,111957.54,7.4,High School,San Francisco,3,Active
+EMP-01527,Siddharth,Jones,Sales,Senior Account Executive,2018-04-26,111652.02,9.6,Bachelor's,Seattle,2,Active
+EMP-01964,William,Davis,Sales,Senior Account Executive,2018-05-25,109693.58,6.4,Bachelor's,Boston,3,Active
+EMP-01403,Vikram,Williams,Sales,Account Executive,2018-12-03,108920.92,4.9,Master's,Boston,2,Active
+EMP-01148,Pooja,Gupta,Sales,Senior Account Executive,2022-08-27,108787.54,8.9,PhD,Seattle,2,Active
+EMP-01904,Kunal,Rao,Sales,Senior Account Executive,2018-01-07,105602.75,9.9,Bachelor's,San Francisco,3,Active
+EMP-01813,Emma,Mishra,Sales,Senior Account Executive,2025-05-20,103866.18,8.6,Master's,Atlanta,4,Active
+EMP-01062,Rahul,Lee,Sales,Account Executive,2023-03-01,103298.22,2.8,Master's,Seattle,3,Active
+EMP-02015,Aarav,Sharma,Sales,Account Executive,2025-12-04,103272.76,5.7,Bachelor's,Boston,3,Active
+EMP-01182,Robert,Martin,Sales,Senior Account Executive,2025-10-23,102748.1,8.4,Bachelor's,Atlanta,3,On Leave
+EMP-01691,Rhea,Clark,Sales,Senior Account Executive,2025-07-12,102525.01,6.8,High School,Austin,3,Active
+EMP-01930,Alexander,Davis,Sales,Senior Account Executive,2020-03-22,102309.45,6.7,Master's,San Francisco,1,Active
+EMP-01250,Ananya,Mehta,Sales,Senior Account Executive,2019-10-19,102192.63,5.4,Master's,Boston,3,Terminated
+EMP-01825,Ananya,Joshi,Sales,Account Executive,2023-08-30,102165.6,4.2,Bachelor's,Seattle,3,Active
+EMP-01464,Priya,Taylor,Sales,Senior Account Executive,2020-08-17,101909.29,8.6,Bachelor's,Atlanta,3,Active
+EMP-01549,William,Smith,Sales,Senior Account Executive,2019-01-28,100532.76,6.5,Bachelor's,New York,3,Active
+EMP-02017,Alexander,Thomas,Sales,Account Executive,2024-11-05,100465.49,5.8,Bachelor's,New York,3,Active
+EMP-01266,Isabella,Sihag,Sales,Senior Account Executive,2020-03-28,100424.22,6.0,Master's,New York,3,Active
+EMP-01689,Rhea,Mehta,Sales,Account Executive,2024-05-12,99863.27,4.7,Bachelor's,New York,1,Active
+EMP-01011,Daniel,Iyer,Sales,Senior Account Executive,2025-08-31,99136.46,8.5,Bachelor's,San Francisco,4,Active
+EMP-01105,Amit,Moore,Sales,Account Executive,2025-04-18,98192.12,4.9,Bachelor's,Boston,2,Active
+EMP-01795,Isabella,Sihag,Sales,Senior Account Executive,2019-08-22,96360.54,5.4,High School,New York,2,Active
+EMP-01846,Rhea,Jones,Sales,Senior Account Executive,2018-04-10,95362.66,8.0,Bachelor's,Boston,2,Active
+EMP-01679,Priya,Bhatia,Sales,Senior Account Executive,2024-06-13,93841.16,7.8,Bachelor's,Austin,3,Active
+EMP-01993,Aarav,Sihag,Sales,Sales Manager,2025-11-07,92718.65,8.1,PhD,Seattle,3,Active
+EMP-01118,Aarav,Nair,Sales,Senior Account Executive,2018-08-12,89255.03,5.2,Master's,Boston,1,Active
+EMP-01538,Ananya,Clark,Sales,Account Executive,2018-11-15,89168.24,3.3,Bachelor's,Austin,3,Active
+EMP-01652,David,Iyer,Sales,Account Executive,2021-04-05,87730.42,2.8,Master's,Seattle,3,Active
+EMP-01597,William,Patel,Sales,Account Executive,2020-03-31,87036.54,2.5,High School,Seattle,4,Active
+EMP-01247,Sarah,Lee,Sales,Account Executive,2024-05-25,86918.81,3.5,Master's,Dallas,2,Active
+EMP-01268,James,Sihag,Sales,Account Executive,2018-07-15,86915.49,3.1,Master's,Seattle,2,Active
+EMP-01715,Amit,Patel,Sales,Account Executive,2020-01-08,86326.79,3.0,Bachelor's,Atlanta,2,Active
+EMP-01598,William,Martin,Sales,Account Executive,2020-01-09,83519.47,3.3,High School,San Francisco,3,Active
+EMP-01914,Neha,Anderson,Sales,Account Executive,2021-06-16,83148.42,4.4,Bachelor's,Seattle,3,Active
+EMP-01229,David,Jones,Sales,Account Executive,2023-04-05,80235.74,3.8,Bachelor's,Dallas,3,Active
+EMP-01474,Aditi,Brown,Sales,Account Executive,2023-09-19,79517.63,4.1,Bachelor's,Austin,3,On Leave
+EMP-01603,Emma,Sharma,Sales,Senior Account Executive,2023-12-16,79233.55,8.8,Bachelor's,Austin,4,Active
+EMP-01077,Aditi,Sihag,Sales,Account Executive,2024-11-08,78295.37,5.9,Master's,San Francisco,3,Active
+EMP-01732,Neha,Reddy,Sales,Account Executive,2021-10-18,78108.43,4.0,Master's,New York,5,Active
+EMP-01676,Sneha,Iyer,Sales,Account Executive,2022-10-04,77908.62,5.5,Master's,San Francisco,3,Active
+EMP-01711,Amit,Bhatia,Sales,Account Executive,2019-04-30,77237.58,3.4,Master's,Austin,3,On Leave
+EMP-01155,Amit,Thomas,Sales,Account Executive,2020-12-21,75921.69,2.3,Bachelor's,Seattle,4,Active
+EMP-01152,Kavita,Thomas,Sales,Sales Representative,2023-04-22,73208.28,1.3,Bachelor's,Atlanta,5,Active
+EMP-01209,Daniel,Sharma,Sales,Account Executive,2024-05-08,73138.46,5.5,Master's,Atlanta,3,Active
+EMP-01710,Neha,Rao,Sales,Sales Representative,2021-02-24,72906.68,2.1,Bachelor's,Austin,2,Active
+EMP-01622,Sophia,Mehta,Sales,Sales Representative,2018-07-07,72421.56,3.4,High School,New York,3,Active
+EMP-01518,Daniel,Iyer,Sales,Account Executive,2023-01-01,72210.68,3.1,Bachelor's,Chicago,4,Active
+EMP-02016,William,Lee,Sales,Account Executive,2025-03-05,71500.22,2.8,Master's,Boston,3,Active
+EMP-01912,David,Verma,Sales,Account Executive,2021-09-20,70267.55,4.3,Bachelor's,Seattle,3,Active
+EMP-02013,Neha,Jackson,Sales,Account Executive,2018-06-16,68795.72,5.7,PhD,Chicago,4,Active
+EMP-01534,Mia,Jones,Sales,Account Executive,2024-04-20,68461.32,4.8,High School,Seattle,3,Active
+EMP-01151,Isabella,Jones,Sales,Account Executive,2020-09-05,66839.77,5.9,Master's,Atlanta,5,On Leave
+EMP-01839,David,Rao,Sales,Account Executive,2022-05-29,66395.12,2.2,Master's,Dallas,5,Active
+EMP-01869,Amit,Kumar,Sales,Sales Representative,2018-04-18,65802.61,0.5,Bachelor's,Boston,3,Active
+EMP-01473,Siddharth,Johnson,Sales,Sales Representative,2024-09-27,65458.06,1.0,Master's,Boston,2,Active
+EMP-01931,Isabella,Nair,Sales,Sales Representative,2025-11-01,65379.02,3.3,Master's,Dallas,3,Active
+EMP-01507,David,Thomas,Sales,Sales Representative,2020-04-30,63569.8,2.1,Bachelor's,Dallas,1,Active
+EMP-01990,Kunal,Clark,Sales,Sales Representative,2022-11-02,63080.22,0.6,High School,Austin,3,Active
+EMP-01541,Daniel,Smith,Sales,Sales Representative,2018-07-17,62712.31,2.9,Master's,Atlanta,3,Active
+EMP-01792,Aditi,Bhatia,Sales,Sales Representative,2019-05-28,61008.82,1.1,Master's,Dallas,3,Active
+EMP-01849,Vikram,Mehta,Sales,Sales Representative,2024-12-18,60369.47,1.0,Bachelor's,Chicago,3,Active
+EMP-01134,David,Smith,Sales,Sales Representative,2025-07-24,60322.51,0.4,Bachelor's,New York,3,On Leave
+EMP-01060,Kunal,Thomas,Sales,Sales Representative,2021-09-22,57680.74,0.7,High School,Atlanta,1,Terminated
+EMP-01972,Siddharth,Jackson,Sales,Account Executive,2021-11-14,57179.71,2.8,Bachelor's,New York,3,Active
+EMP-01796,Emily,Taylor,Sales,Sales Representative,2020-01-14,56812.84,2.2,Bachelor's,Austin,3,Active
+EMP-02019,Daniel,Thomas,Sales,Sales Representative,2020-02-26,56678.81,2.2,Master's,San Francisco,2,Active
+EMP-01465,Vikram,Reddy,Sales,Sales Representative,2018-11-16,56538.62,0.9,Bachelor's,Chicago,3,Active
+EMP-01954,Pooja,Nair,Sales,Sales Representative,2018-03-06,56335.5,0.3,Bachelor's,Chicago,3,Active
+EMP-01686,Aarav,Chopra,Sales,Sales Representative,2024-06-03,56112.17,0.2,Bachelor's,Atlanta,2,Active
+EMP-01367,Sophia,Clark,Sales,Sales Representative,2025-03-20,54702.04,3.9,Bachelor's,Atlanta,2,Active
+EMP-01606,Neha,Gupta,Sales,Sales Representative,2021-04-06,54250.38,1.2,Bachelor's,Dallas,2,Active
+EMP-01380,Kavita,Chopra,Sales,Sales Representative,2024-07-20,53659.8,1.0,Bachelor's,Atlanta,3,Active
+EMP-01195,Isabella,Verma,Sales,Sales Representative,2022-07-04,52694.15,4.0,Bachelor's,Atlanta,4,Active
+EMP-01588,David,Nair,Sales,Sales Representative,2021-04-25,52289.94,2.6,Bachelor's,Boston,3,Active
+EMP-01998,Emma,Miller,Sales,Sales Representative,2021-04-02,52081.1,3.4,Bachelor's,Austin,2,Active
+EMP-01387,Ethan,Clark,Sales,Sales Representative,2024-03-09,51173.52,0.0,Bachelor's,Atlanta,2,On Leave
+EMP-01682,Sneha,Sihag,Sales,Sales Representative,2023-08-22,50216.15,1.4,Bachelor's,San Francisco,3,Active
+EMP-01364,Kavita,Iyer,Sales,Sales Representative,2021-03-30,50119.83,0.6,Bachelor's,Austin,3,Active
+EMP-01258,William,Martin,Sales,Sales Representative,2023-08-10,49805.1,0.4,Bachelor's,New York,3,Active
+EMP-01453,Pooja,Thomas,Sales,Sales Representative,2025-05-10,49555.96,4.0,High School,Chicago,3,Active
+EMP-01442,Priya,Davis,Sales,Sales Representative,2020-03-10,49272.27,1.9,Bachelor's,Atlanta,2,Active
+EMP-01837,Sophia,Thomas,Sales,Sales Representative,2020-07-17,49140.75,3.5,Bachelor's,New York,3,Active
+EMP-01777,James,Chopra,Sales,Sales Representative,2022-05-16,48949.17,2.6,Bachelor's,Boston,3,Active
+EMP-01131,Amit,Gupta,Sales,Sales Representative,2021-06-13,48673.81,0.7,Bachelor's,Boston,3,Active
+EMP-01139,Rahul,Martin,Sales,Sales Representative,2021-08-17,47575.87,1.3,Bachelor's,San Francisco,4,Active
+EMP-01928,Priya,Nair,Sales,Sales Representative,2025-07-29,47348.6,1.9,Bachelor's,New York,2,Active
+EMP-01107,David,Mishra,Sales,Software Engineer I,2023-01-21,47276.9,1.8,Bachelor's,Austin,4,Active
+EMP-01241,Sophia,Wilson,Sales,Sales Representative,2020-01-09,45936.81,1.5,Bachelor's,Austin,1,Active
+EMP-01987,James,Joshi,Sales,Sales Representative,2018-09-13,45573.93,1.1,High School,Atlanta,3,Active
+EMP-01569,Emily,Wilson,Sales,Sales Representative,2021-05-26,44495.28,1.4,Bachelor's,Boston,3,Active
+EMP-01499,Aarav,Miller,Sales,Sales Representative,2022-03-22,42985.18,3.0,Bachelor's,Boston,3,Active
+EMP-01359,Pooja,Rao,Sales,Sales Representative,2021-05-07,42901.43,3.0,Bachelor's,Dallas,3,Active
+EMP-01308,Michael,Sharma,Sales,Sales Representative,2020-12-19,40988.56,1.7,Master's,Seattle,3,Active
+EMP-02003,Mia,Jackson,Sales,Sales Representative,2018-08-18,35098.81,0.1,Bachelor's,Seattle,4,Active
+EMP-02005,Amit,Rao,Sales,Sales Representative,2019-08-03,34762.96,0.1,PhD,Dallas,2,Active
+EMP-01406,Emma,Johnson,Sales,Sales Representative,2020-02-07,33347.24,0.5,Master's,Atlanta,3,Active
+EMP-01006,Vikram,Anderson,Sales,Sales Representative,2021-11-09,33123.79,1.4,High School,Boston,3,Active

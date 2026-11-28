@@ -1,0 +1,22 @@
+Table,Column,Type,Nullable,PrimaryKey,ForeignKey,Description,ExampleValue,ValidationRule
+hr_salary_data_clean,EmployeeID,VARCHAR(16),No,Yes,No,Unique employee identifier,EMP-01042,Regex ^EMP-\d{5}$ and unique
+hr_salary_data_clean,FirstName,VARCHAR(50),No,No,No,Employee first name,Aarav,Non-empty string
+hr_salary_data_clean,LastName,VARCHAR(50),No,No,No,Employee family name,Sharma,Non-empty string
+hr_salary_data_clean,Department,VARCHAR(50),No,No,Yes,Functional corporate department,Engineering,Canonical title case department
+hr_salary_data_clean,JobTitle,VARCHAR(80),No,No,Yes,Official corporate job title,Senior Software Engineer,Non-empty string
+hr_salary_data_clean,HireDate,DATE,No,No,Yes,Calendar onboarding date,2021-04-18,Valid date <= 2025-12-31
+hr_salary_data_clean,Salary,DECIMAL(12;2),No,No,No,Base annual salary in USD,128500.00,Numeric > 0
+hr_salary_data_clean,ExperienceYears,DECIMAL(4;1),No,No,No,Total professional industry experience,7.5,Numeric >= 0.0
+hr_salary_data_clean,EducationLevel,VARCHAR(30),No,No,No,Highest education credential,Bachelor's,Allowed: High School; Bachelor's; Master's; PhD
+hr_salary_data_clean,Location,VARCHAR(50),No,No,Yes,Metropolitan office location,San Francisco,Allowed metropolitan hub
+hr_salary_data_clean,PerformanceScore,INTEGER,No,No,No,Performance rating,4,Integer between 1 and 5
+hr_salary_data_clean,EmploymentStatus,VARCHAR(20),No,No,No,Employment standing,Active,Allowed: Active; On Leave; Terminated
+hr_salary_data_clean,HireYear,INTEGER,No,No,No,Year of hire,2021,Integer between 2018 and 2025
+hr_salary_data_clean,HireMonth,INTEGER,No,No,No,Month of hire (1-12),4,Integer 1 to 12
+hr_salary_data_clean,HireMonthName,VARCHAR(12),No,No,No,Month name of hire,April,Standard month name
+hr_salary_data_clean,HireYearMonth,VARCHAR(7),No,No,No,Year-Month identifier,2021-04,Format YYYY-MM
+hr_salary_data_clean,SalaryBand,VARCHAR(20),No,No,No,Categorical compensation tier,Senior,Entry Level; Lower Mid; Upper Mid; Senior; Executive
+hr_salary_data_clean,TenureYears,DECIMAL(4;1),No,No,No,Tenure at company in years,4.7,Numeric >= 0.0
+hr_salary_data_clean,DeptSalaryRank,INTEGER,No,No,No,Intra-dept rank with gaps (RANK),2,Integer >= 1
+hr_salary_data_clean,DeptSalaryDenseRank,INTEGER,No,No,No,Intra-dept rank without gaps (DENSE_RANK),2,Integer >= 1
+hr_salary_data_clean,OverallSalaryRank,INTEGER,No,No,No,Overall salary rank (RANK),45,Integer >= 1

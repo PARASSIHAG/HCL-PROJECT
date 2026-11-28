@@ -1,0 +1,26 @@
+EmployeeID,FirstName,LastName,Department,JobTitle,HireDate,Salary,ExperienceYears,EducationLevel,Location,PerformanceScore,EmploymentStatus
+EMP-01001,Rohan,Verma,Data Analytics,Head of Analytics,2020-07-03,105000.0,12.2,Bachelor's,Chicago,2,Active
+EMP-01002,Ananya,Singh,Marketing,Director of Marketing,2019-01-19,167593.65,8.3,Master's,Austin,1,Terminated
+EMP-01003,Kavita,Verma,Human Resources,Chief People Officer,2025-04-15,193935.41,14.0,Bachelor's,Atlanta,3,Active
+EMP-01004,Kavita,Jackson,Sales,VP of Global Sales,2018-01-27,204804.91,14.2,Bachelor's,Chicago,3,Active
+EMP-01005,Sophia,Miller,Data Analytics,Senior Data Analyst,2021-10-10,105000.0,5.8,Master's,San Francisco,2,Active
+EMP-01006,Vikram,Anderson,Sales,Sales Representative,2021-11-09,33123.79,1.4,High School,Boston,3,Active
+EMP-01007,Rahul,Martin,Engineering,Engineering Manager,2022-03-31,128500.0,9.0,Bachelor's,San Francisco,3,Active
+EMP-01008,Michael,Wilson,Engineering,Engineering Manager,2018-10-12,128500.0,9.5,Bachelor's,New York,1,Active
+EMP-01009,Kavita,Williams,Engineering,Software Engineer I,2019-02-18,95200.0,3.6,Bachelor's,Atlanta,3,Active
+EMP-01010,Emily,Martin,Healthcare Support,Wellness Program Manager,2019-10-29,125847.89,9.2,Master's,Seattle,5,Active
+EMP-01011,Daniel,Iyer,Sales,Senior Account Executive,2025-08-31,99136.46,8.5,Bachelor's,San Francisco,4,Active
+EMP-01012,Neha,Mishra,Data Analytics,Data Analyst,2021-01-10,78500.0,3.8,Bachelor's,Austin,2,Active
+EMP-01013,David,Patel,Engineering,Software Engineer II,2021-07-16,95200.0,6.3,Master's,Atlanta,4,Active
+EMP-01014,Emily,Gupta,Data Analytics,Data Analyst,2024-05-12,98912.98,5.7,Bachelor's,Seattle,4,Active
+EMP-01015,Arjun,Clark,Data Analytics,Data Scientist,2025-03-18,136565.36,8.4,Bachelor's,Dallas,4,Active
+EMP-01016,Amit,Smith,Operations,Operations Specialist,2024-04-18,65296.17,3.0,Bachelor's,Boston,2,Active
+EMP-01017,Sophia,Taylor,Finance,Finance Manager,2019-07-21,168048.69,7.3,Bachelor's,Dallas,3,Active
+EMP-01018,Vikram,Patel,Engineering,Software Engineer I,2019-10-18,77772.72,1.5,Bachelor's,Atlanta,1,Active
+EMP-01019,Sneha,Anderson,Data Analytics,Data Scientist,2023-04-02,155670.65,7.0,Bachelor's,Boston,3,Active
+EMP-01020,Aarav,Mehta,Engineering,VP of Engineering,2020-12-28,240000.0,20.8,High School,Seattle,3,Active
+EMP-01021,Rohan,Williams,Operations,Director of Operations,2018-01-14,178774.76,9.3,Master's,Boston,4,Active
+EMP-01022,Kunal,Reddy,Operations,Operations Manager,2023-09-11,134710.99,10.1,Bachelor's,Austin,4,Active
+EMP-01023,Amit,Wilson,Data Analytics,Data Analyst,2023-12-13,82480.44,4.2,Bachelor's,New York,4,Active
+EMP-01024,David,Clark,Engineering,Software Engineer I,2022-01-26,66822.61,1.3,Bachelor's,Boston,3,Active
+EMP-01025,Siddharth,Patel,Engineering,Software Engineer II,2018-11-19,114852.85,6.5,Bachelor's,San Francisco,3,Active

@@ -1,0 +1,69 @@
+DEPARTMENT_NAME,EMPLOYEE_ID,FULL_NAME,JOB_TITLE,BASE_SALARY
+Data Analytics,EMP-01951,Sophia Taylor,Head of Analytics,240000.0
+Engineering,EMP-01020,Aarav Mehta,VP of Engineering,240000.0
+Engineering,EMP-01103,Daniel Moore,VP of Engineering,240000.0
+Engineering,EMP-01123,Rohan Thomas,Engineering Manager,240000.0
+Engineering,EMP-01161,Siddharth Thomas,Engineering Manager,240000.0
+Engineering,EMP-01170,Rhea Smith,VP of Engineering,240000.0
+Engineering,EMP-01179,Kavita Gupta,VP of Engineering,240000.0
+Engineering,EMP-01196,Ananya Clark,VP of Engineering,240000.0
+Engineering,EMP-01235,Rahul Mishra,VP of Engineering,240000.0
+Engineering,EMP-01246,Alexander Williams,VP of Engineering,240000.0
+Engineering,EMP-01297,Aditi Clark,VP of Engineering,240000.0
+Engineering,EMP-01317,Ethan Smith,VP of Engineering,240000.0
+Engineering,EMP-01322,Arjun Jones,VP of Engineering,240000.0
+Engineering,EMP-01332,Pooja Sharma,Engineering Manager,240000.0
+Engineering,EMP-01373,Emily Anderson,VP of Engineering,240000.0
+Engineering,EMP-01399,Jessica Anderson,VP of Engineering,240000.0
+Engineering,EMP-01404,Amit Anderson,VP of Engineering,240000.0
+Engineering,EMP-01436,Mia Jones,Engineering Manager,240000.0
+Engineering,EMP-01475,Olivia Williams,VP of Engineering,240000.0
+Engineering,EMP-01566,James Anderson,VP of Engineering,240000.0
+Engineering,EMP-01580,Arjun Rao,VP of Engineering,240000.0
+Engineering,EMP-01599,Mia Miller,VP of Engineering,240000.0
+Engineering,EMP-01610,Rahul Anderson,VP of Engineering,240000.0
+Engineering,EMP-01611,Priya Reddy,VP of Engineering,240000.0
+Engineering,EMP-01656,Amit Patel,VP of Engineering,240000.0
+Engineering,EMP-01685,Olivia Williams,VP of Engineering,240000.0
+Engineering,EMP-01706,David Reddy,VP of Engineering,240000.0
+Engineering,EMP-01801,Emma Patel,VP of Engineering,240000.0
+Engineering,EMP-01831,David Verma,VP of Engineering,240000.0
+Engineering,EMP-01845,Vikram Mehta,VP of Engineering,240000.0
+Engineering,EMP-01947,Rhea Iyer,VP of Engineering,240000.0
+Engineering,EMP-01991,Ananya Jackson,VP of Engineering,240000.0
+Finance,EMP-01059,Daniel Thomas,Chief Financial Officer,240000.0
+Finance,EMP-01110,Emily Sharma,VP of Global Sales,240000.0
+Finance,EMP-01130,Sophia Mehta,Chief Financial Officer,240000.0
+Finance,EMP-01146,Mia Williams,Chief Financial Officer,240000.0
+Finance,EMP-01233,Rhea Jones,Chief Financial Officer,240000.0
+Finance,EMP-01306,Vikram Taylor,Chief Financial Officer,240000.0
+Finance,EMP-01350,Priya Kumar,Chief Financial Officer,240000.0
+Finance,EMP-01494,Kunal Rao,Chief Financial Officer,240000.0
+Finance,EMP-01500,Ananya Iyer,Chief Financial Officer,240000.0
+Finance,EMP-01551,Vikram Williams,Chief Financial Officer,240000.0
+Finance,EMP-01558,Priya Anderson,Chief Financial Officer,240000.0
+Finance,EMP-01591,Sarah Joshi,Chief Financial Officer,240000.0
+Finance,EMP-01627,Ananya Thomas,Chief Financial Officer,240000.0
+Finance,EMP-01900,Jessica Thomas,Chief Financial Officer,240000.0
+Finance,EMP-01983,Priya Iyer,Chief Financial Officer,240000.0
+Human Resources,EMP-01052,Emily Williams,Chief People Officer,240000.0
+Human Resources,EMP-01557,Vikram Davis,Chief People Officer,240000.0
+Human Resources,EMP-01592,Pooja Smith,Chief People Officer,240000.0
+Human Resources,EMP-01823,Rhea Kumar,Chief People Officer,240000.0
+Legal,EMP-01313,Pooja Miller,General Counsel,240000.0
+Legal,EMP-01393,Vikram Taylor,General Counsel,240000.0
+Legal,EMP-01763,Aarav Bhatia,General Counsel,240000.0
+Legal,EMP-01996,Aarav Anderson,General Counsel,240000.0
+Legal,EMP-02000,Ananya Davis,General Counsel,240000.0
+Sales,EMP-01157,David Clark,VP of Global Sales,240000.0
+Sales,EMP-01264,Rahul Davis,VP of Global Sales,240000.0
+Sales,EMP-01556,Kavita Johnson,VP of Global Sales,240000.0
+Sales,EMP-01563,Robert Taylor,VP of Global Sales,240000.0
+Sales,EMP-01649,Robert Jones,VP of Global Sales,240000.0
+Sales,EMP-01737,Rhea Sihag,VP of Global Sales,240000.0
+Sales,EMP-01892,Siddharth Iyer,VP of Global Sales,240000.0
+Sales,EMP-01958,Mia Mishra,VP of Global Sales,240000.0
+Sales,EMP-01970,Mia Bhatia,VP of Global Sales,240000.0
+Marketing,EMP-01502,William Wilson,Director of Marketing,223931.35
+Operations,EMP-01736,Priya Bhatia,Director of Operations,200815.49
+Healthcare Support,EMP-01203,Pooja Patel,Wellness Program Manager,143976.12

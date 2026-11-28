@@ -1,0 +1,16 @@
+test_id,test_name,expected_result,actual_result,status,remarks
+TEST-01,Duplicate Employee IDs in Clean Data,0,0,PASS,Zero duplicates allowed in clean dataset
+TEST-02,Missing Employee IDs,0,0,PASS,Every record must have a non-null EmployeeID
+TEST-03,Salary Ties Preservation,> 0 tied rows,70 tied rows,PASS,Salary ties must be preserved for ranking analysis
+TEST-04,Negative Salary Validation,0,0,PASS,Salaries must be strictly non-negative
+TEST-05,Invalid Salary Values (<= 0 or Null),0,0,PASS,Salaries must be strictly positive numeric values
+TEST-06,Future Hire Dates Validation,0,0,PASS,Hire dates must be <= 2025-12-31
+TEST-07,Invalid Experience Validation (< 0),0,0,PASS,Experience years must be >= 0
+TEST-08,Department Taxonomy References,0,0,PASS,All departments must belong to canonical taxonomy
+TEST-09,Fact-to-Dimension Key Integrity,0,0,PASS,Zero orphan foreign keys in fact table
+TEST-10,Python Total vs SQL Total Payroll Reconciliation,"$128,312,210.32","$128,312,210.32",PASS,Discrepancy must be 0.00
+TEST-11,Department Average Reconciliation (Engineering),"$144,049.54","$144,049.54",PASS,Averages between Python and SQL must match identically
+TEST-12,Monthly Hiring Periods Count,96,96,PASS,Total active hiring months must match across systems
+TEST-13,Salary Band Classification Alignment,100% Match,5 bands evaluated,PASS,Python and SQL salary band counts must match identically
+TEST-14,RANK() Gap Skipping Correctness,0 rows at Rank 2 (Skipped to 32),0 rows at Rank 2,PASS,RANK() must skip positions after tied salaries
+TEST-15,DENSE_RANK() Contiguous Ordering Correctness,> 0 rows at Dense Rank 2,1 rows at Dense Rank 2,PASS,DENSE_RANK() must assign next consecutive integer without skipping

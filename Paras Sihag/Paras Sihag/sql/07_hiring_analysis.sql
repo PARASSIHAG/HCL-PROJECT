@@ -1,0 +1,138 @@
+-- ============================================================================
+-- SCRIPT 07: HIRING TREND AND RECRUITMENT VELOCITY QUERIES (Q17 - Q24)
+-- Project: Salary and Hiring Trends by Department (Experiment 11)
+-- Developer: Paras Sihag | ABES Engineering College
+-- ============================================================================
+
+-- QUERY 17: Annual Hiring Volume and Historical Trajectory (2018 - 2025)
+-- Business Objective: Track yearly talent onboarding volume across the multi-year timeline.
+SELECT 
+    dt.CALENDAR_YEAR AS HIRE_YEAR,
+    COUNT(f.FACT_ID) AS TOTAL_HIRES,
+    ROUND(SUM(f.BASE_SALARY), 2) AS COMMITTED_ANNUAL_PAYROLL,
+    ROUND(AVG(f.BASE_SALARY), 2) AS AVERAGE_STARTING_SALARY
+FROM FACT_EMPLOYEE_SALARY f
+JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+GROUP BY dt.CALENDAR_YEAR
+ORDER BY dt.CALENDAR_YEAR ASC;
+
+-- QUERY 18: Month-wise Seasonal Hiring Aggregations (Calendar Months 1 - 12)
+-- Business Objective: Uncover cyclical talent onboarding peaks and seasonal lulls.
+SELECT 
+    dt.MONTH_NUMBER,
+    TRIM(dt.MONTH_NAME) AS MONTH_NAME,
+    COUNT(f.FACT_ID) AS TOTAL_HIRES,
+    ROUND(COUNT(f.FACT_ID) * 100.0 / SUM(COUNT(f.FACT_ID)) OVER (), 2) AS PERCENTAGE_OF_ALL_HIRES
+FROM FACT_EMPLOYEE_SALARY f
+JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+GROUP BY dt.MONTH_NUMBER, TRIM(dt.MONTH_NAME)
+ORDER BY dt.MONTH_NUMBER ASC;
+
+-- QUERY 19: Quarter-wise Hiring Velocity (Q1 through Q4)
+-- Business Objective: Evaluate quarterly corporate recruitment pacing.
+SELECT 
+    dt.CALENDAR_QUARTER,
+    COUNT(f.FACT_ID) AS TOTAL_HIRES,
+    ROUND(AVG(f.BASE_SALARY), 2) AS AVG_SALARY_PER_QUARTER
+FROM FACT_EMPLOYEE_SALARY f
+JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+GROUP BY dt.CALENDAR_QUARTER
+ORDER BY dt.CALENDAR_QUARTER ASC;
+
+-- QUERY 20: Department-wise Annual Hiring Distribution Matrix
+-- Business Objective: Assess recruitment allocation by department across years.
+SELECT 
+    d.DEPARTMENT_NAME,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2018 THEN 1 ELSE 0 END) AS HIRES_2018,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2019 THEN 1 ELSE 0 END) AS HIRES_2019,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2020 THEN 1 ELSE 0 END) AS HIRES_2020,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2021 THEN 1 ELSE 0 END) AS HIRES_2021,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2022 THEN 1 ELSE 0 END) AS HIRES_2022,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2023 THEN 1 ELSE 0 END) AS HIRES_2023,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2024 THEN 1 ELSE 0 END) AS HIRES_2024,
+    SUM(CASE WHEN dt.CALENDAR_YEAR = 2025 THEN 1 ELSE 0 END) AS HIRES_2025,
+    COUNT(f.FACT_ID) AS TOTAL_DEPT_HIRES
+FROM FACT_EMPLOYEE_SALARY f
+JOIN DIM_DEPARTMENT d ON f.DEPARTMENT_ID = d.DEPARTMENT_ID
+JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+GROUP BY d.DEPARTMENT_NAME
+ORDER BY TOTAL_DEPT_HIRES DESC;
+
+-- QUERY 21: Hiring Frequency by Job Role / Title
+-- Business Objective: Identify highest-demand corporate skill profiles.
+SELECT 
+    j.JOB_TITLE,
+    d.DEPARTMENT_NAME,
+    COUNT(f.FACT_ID) AS TOTAL_HIRED,
+    ROUND(AVG(f.BASE_SALARY), 2) AS AVG_SALARY
+FROM FACT_EMPLOYEE_SALARY f
+JOIN DIM_JOB j ON f.JOB_ID = j.JOB_ID
+JOIN DIM_DEPARTMENT d ON f.DEPARTMENT_ID = d.DEPARTMENT_ID
+GROUP BY j.JOB_TITLE, d.DEPARTMENT_NAME
+ORDER BY TOTAL_HIRED DESC;
+
+-- QUERY 22: Year-over-Year (YoY) Hiring Net Growth Percentage (Using LAG Function)
+-- Business Objective: Measure annual percentage expansion or contraction in recruitment.
+WITH ANNUAL_SUMMARY AS (
+    SELECT 
+        dt.CALENDAR_YEAR,
+        COUNT(f.FACT_ID) AS CURRENT_YEAR_HIRES
+    FROM FACT_EMPLOYEE_SALARY f
+    JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+    GROUP BY dt.CALENDAR_YEAR
+)
+SELECT 
+    CALENDAR_YEAR,
+    CURRENT_YEAR_HIRES,
+    LAG(CURRENT_YEAR_HIRES, 1) OVER (ORDER BY CALENDAR_YEAR ASC) AS PRIOR_YEAR_HIRES,
+    CURRENT_YEAR_HIRES - LAG(CURRENT_YEAR_HIRES, 1) OVER (ORDER BY CALENDAR_YEAR ASC) AS NET_HIRE_CHANGE,
+    ROUND(
+        (CURRENT_YEAR_HIRES - LAG(CURRENT_YEAR_HIRES, 1) OVER (ORDER BY CALENDAR_YEAR ASC)) * 100.0 /
+        NULLIF(LAG(CURRENT_YEAR_HIRES, 1) OVER (ORDER BY CALENDAR_YEAR ASC), 0),
+        2
+    ) AS YOY_GROWTH_PERCENTAGE
+FROM ANNUAL_SUMMARY
+ORDER BY CALENDAR_YEAR ASC;
+
+-- QUERY 23: Month-over-Month (MoM) Recruitment Momentum & Trajectory
+-- Business Objective: Track short-term recruitment surges and contractions across all 96 months.
+WITH MONTHLY_AGG AS (
+    SELECT 
+        dt.YEAR_MONTH,
+        dt.CALENDAR_YEAR,
+        dt.MONTH_NUMBER,
+        COUNT(f.FACT_ID) AS MONTHLY_HIRES
+    FROM FACT_EMPLOYEE_SALARY f
+    JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+    GROUP BY dt.YEAR_MONTH, dt.CALENDAR_YEAR, dt.MONTH_NUMBER
+)
+SELECT 
+    YEAR_MONTH,
+    MONTHLY_HIRES,
+    LAG(MONTHLY_HIRES, 1) OVER (ORDER BY YEAR_MONTH ASC) AS PREV_MONTH_HIRES,
+    MONTHLY_HIRES - LAG(MONTHLY_HIRES, 1) OVER (ORDER BY YEAR_MONTH ASC) AS MOM_ABS_CHANGE
+FROM MONTHLY_AGG
+ORDER BY YEAR_MONTH ASC;
+
+-- QUERY 24: 3-Month Moving Average of Recruitment Intake
+-- Business Objective: Smooth short-term hiring fluctuations to isolate underlying trend.
+WITH MONTHLY_SERIES AS (
+    SELECT 
+        dt.YEAR_MONTH,
+        COUNT(f.FACT_ID) AS HIRES_COUNT
+    FROM FACT_EMPLOYEE_SALARY f
+    JOIN DIM_DATE dt ON f.DATE_KEY = dt.DATE_KEY
+    GROUP BY dt.YEAR_MONTH
+)
+SELECT 
+    YEAR_MONTH,
+    HIRES_COUNT,
+    ROUND(
+        AVG(HIRES_COUNT) OVER (
+            ORDER BY YEAR_MONTH ASC 
+            ROWS BETWEEN 2 PRECEDING AND CURRENT ROW
+        ), 
+        2
+    ) AS THREE_MONTH_MOVING_AVG
+FROM MONTHLY_SERIES
+ORDER BY YEAR_MONTH ASC;
