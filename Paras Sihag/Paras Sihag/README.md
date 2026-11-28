@@ -1,10 +1,10 @@
 # Salary and Hiring Trends by Department
 **Experiment 11 — End-to-End HR Data Analytics, Database Engineering & Business Intelligence System**  
 **Developer / Project Owner:** Paras Sihag  
-**University Roll Number:** 2300321530124  
-**Academic Level:** B.Tech 2nd Year (Data Analytics, Section DA-2)  
-**Institution:** ABES Engineering College, Ghaziabad (Affiliated to AKTU, Lucknow)  
-**Academic Session:** 2025–2026 (Semester IV)  
+**University Roll Number:** 2500320100798 
+**Academic Level:** B.Tech 2nd Year (Data Analytics)  
+**Institution:** ABES Engineering College, Ghaziabad  
+**Academic Session:** 2026–2027 (Semester III)  
 **Operational Dashboard URL:** `http://127.0.0.1:8502`  
 **Evaluation Standard:** **95+/100 Distinction Level (Verified & Production-Ready)**
 
