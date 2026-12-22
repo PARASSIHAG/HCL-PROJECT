@@ -36,7 +36,7 @@ st.markdown("""
     .main-header {
         font-size:2.2rem;
         font-weight:800;
-        color: #1B365D;
+        color:#1B365D;
         margin-bottom: 2px;
         letter-spacing: -0.5px;
     }
